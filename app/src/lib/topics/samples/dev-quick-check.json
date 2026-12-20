@@ -1,0 +1,120 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "d4499ed3-2964-47f8-b77d-fb43caf97dbb",
+    "title": "Dev quick check",
+    "description": "Dev builds only: 5 easy exercises (2 open) to test a full cycle in a few minutes.",
+    "level": "Beginner",
+    "uiLanguage": "en",
+    "targetLanguage": null,
+    "tags": ["dev"],
+    "createdWith": "Claude",
+    "sources": ["general knowledge"]
+  },
+  "lessons": [
+    { "id": "l1", "title": "Everyday facts", "summary": "Colours, the sun, capitals, sleep, plants and fire: easy facts to check the app, not to learn from." }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001", "lesson": "l1", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "What colour do you get by mixing blue and yellow paint?",
+      "choices": ["Red", "Green", "Purple", "Orange"],
+      "answer": { "correct": [1] },
+      "explanation": "Blue and yellow make green.",
+      "variants": [
+        {
+          "prompt": "What colour do you get by mixing red and white paint?",
+          "choices": ["Pink", "Brown", "Blue", "Grey"],
+          "answer": { "correct": [0] },
+          "explanation": "Red lightened with white makes pink."
+        }
+      ]
+    },
+    {
+      "id": "ex-002", "lesson": "l1", "type": "true_false", "grading": "auto", "difficulty": 1,
+      "prompt": "The sun rises in the east.",
+      "answer": { "value": true },
+      "explanation": "The Earth turns towards the east, so the sun appears there in the morning.",
+      "variants": [
+        {
+          "prompt": "At sea level, water boils at 50 °C.",
+          "answer": { "value": false },
+          "explanation": "At sea level water boils at 100 °C."
+        }
+      ]
+    },
+    {
+      "id": "ex-003", "lesson": "l1", "type": "short_text", "grading": "auto", "difficulty": 1,
+      "prompt": "What is the capital of France?",
+      "answer": { "accepted": ["Paris"] },
+      "explanation": "Paris is the capital of France.",
+      "variants": [
+        {
+          "prompt": "What is the capital of Italy?",
+          "answer": { "accepted": ["Rome", "Roma"] },
+          "explanation": "Rome is the capital of Italy."
+        }
+      ]
+    },
+    {
+      "id": "ex-004", "lesson": "l1", "type": "open", "grading": "llm", "difficulty": 1,
+      "prompt": "In one or two sentences, why do people need sleep?",
+      "maxWords": 40,
+      "answer": {
+        "reference": "Sleep lets the body and brain rest and repair, and it helps the brain store what was learned during the day.",
+        "rubric": [
+          { "point": "Says the body or brain rests or repairs during sleep", "weight": 1 },
+          { "point": "Mentions memory or learning", "weight": 1 }
+        ],
+        "passMark": 0.5
+      },
+      "explanation": "Sleep is when the body recovers and the brain sorts and keeps memories.",
+      "variants": [
+        {
+          "prompt": "In one or two sentences, why do people need to drink water?",
+          "maxWords": 40,
+          "answer": {
+            "reference": "The body is mostly water and loses some all the time; drinking replaces it so organs work and body temperature stays right.",
+            "rubric": [
+              { "point": "Says the body loses water or needs to replace it", "weight": 1 },
+              { "point": "Gives one thing water does in the body (organs, temperature, blood, digestion)", "weight": 1 }
+            ],
+            "passMark": 0.5
+          },
+          "explanation": "We lose water through breath, sweat and urine, and the body needs it to work."
+        }
+      ]
+    },
+    {
+      "id": "ex-005", "lesson": "l1", "type": "open", "grading": "llm", "difficulty": 1,
+      "prompt": "Name two things a plant needs to grow.",
+      "maxWords": 30,
+      "answer": {
+        "reference": "Light and water (also air, or carbon dioxide, and nutrients from the soil).",
+        "rubric": [
+          { "point": "Names one correct need: light, water, air or carbon dioxide, soil or nutrients", "weight": 1 },
+          { "point": "Names a second, different correct need", "weight": 1 }
+        ],
+        "passMark": 0.5
+      },
+      "explanation": "Plants make their food from light, water and carbon dioxide, and take minerals from the soil.",
+      "variants": [
+        {
+          "prompt": "Name two things a fire needs to burn.",
+          "maxWords": 30,
+          "answer": {
+            "reference": "Fuel and oxygen (and heat).",
+            "rubric": [
+              { "point": "Names one correct need: fuel, oxygen or air, heat", "weight": 1 },
+              { "point": "Names a second, different correct need", "weight": 1 }
+            ],
+            "passMark": 0.5
+          },
+          "explanation": "A fire needs fuel, oxygen and heat: take one away and it goes out."
+        }
+      ]
+    }
+  ],
+  "session": { "exercisesPerCycle": 5, "passScore": 0.7 }
+}

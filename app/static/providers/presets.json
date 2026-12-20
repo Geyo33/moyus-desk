@@ -1,0 +1,117 @@
+{
+  "format": "moyus-desk/presets",
+  "version": 1,
+  "checked": "2026-12-04",
+  "presets": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "baseUrl": "https://api.openai.com/v1",
+      "json": "schema",
+      "temperature": false,
+      "models": true,
+      "keyUrl": "https://platform.openai.com/api-keys",
+      "modelsUrl": "https://developers.openai.com/api/docs/models",
+      "freeTier": "No free tier: you pay per use."
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic (Claude)",
+      "baseUrl": "https://api.anthropic.com/v1",
+      "json": "schema",
+      "temperature": false,
+      "models": false,
+      "keyUrl": "https://platform.claude.com/settings/keys",
+      "modelsUrl": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "freeTier": "No free tier: you pay per use."
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "json": "schema",
+      "temperature": false,
+      "models": true,
+      "keyUrl": "https://aistudio.google.com/apikey",
+      "modelsUrl": "https://aistudio.google.com/docs/models",
+      "freeTier": "Free tier with daily limits.",
+      "dataNotice": "Gemini's free tier may use your prompts to improve Google's products. Paid keys don't."
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "baseUrl": "https://api.deepseek.com",
+      "json": "object",
+      "temperature": true,
+      "models": true,
+      "keyUrl": "https://platform.deepseek.com/api_keys",
+      "modelsUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "freeTier": "No free tier: low prices, pay per use."
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "json": "schema",
+      "temperature": false,
+      "models": true,
+      "keyUrl": "https://openrouter.ai/keys",
+      "modelsUrl": "https://openrouter.ai/models",
+      "freeTier": "Pay per use; a few free models with low daily limits.",
+      "dataNotice": "OpenRouter's free models may log your prompts or use them for training."
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "json": "schema",
+      "temperature": true,
+      "models": true,
+      "keyUrl": "https://console.groq.com/keys",
+      "modelsUrl": "https://console.groq.com/docs/models",
+      "freeTier": "Free tier with rate limits."
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "json": "object",
+      "temperature": true,
+      "models": true,
+      "keyUrl": "https://console.mistral.ai/api-keys",
+      "modelsUrl": "https://docs.mistral.ai/getting-started/models/",
+      "freeTier": "Free Experiment plan with low limits.",
+      "dataNotice": "Mistral's free Experiment plan may use your prompts for training."
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi Platform (Moonshot)",
+      "baseUrl": "https://api.moonshot.ai/v1",
+      "json": "object",
+      "temperature": false,
+      "models": true,
+      "keyUrl": "https://platform.moonshot.ai/console/api-keys",
+      "modelsUrl": "https://platform.kimi.ai/docs/models",
+      "freeTier": "Pay per use."
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen (Alibaba Model Studio)",
+      "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "json": "object",
+      "temperature": true,
+      "models": false,
+      "keyUrl": "https://modelstudio.console.alibabacloud.com/",
+      "modelsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "freeTier": "Free quota for new accounts, then pay per use."
+    },
+    {
+      "id": "custom",
+      "name": "Custom URL",
+      "baseUrl": null,
+      "json": "none",
+      "temperature": true,
+      "models": true
+    }
+  ]
+}

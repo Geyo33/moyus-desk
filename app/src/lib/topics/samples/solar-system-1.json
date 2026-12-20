@@ -1,0 +1,371 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "cfb340b7-add5-4f16-b547-4eb7c6a730ec",
+    "title": "The Solar System 1: the planets",
+    "description": "The eight planets: their order from the Sun, their sizes and a few records.",
+    "level": "Beginner",
+    "uiLanguage": "en",
+    "targetLanguage": null,
+    "tags": [
+      "astronomy",
+      "solar system",
+      "science"
+    ],
+    "createdWith": "Claude",
+    "sources": [
+      "general knowledge"
+    ]
+  },
+  "series": {
+    "id": "10f89119-1430-40a0-ba73-5c32aac66497",
+    "part": 1,
+    "of": 3
+  },
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "Order of the planets",
+      "summary": "From the Sun outwards: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The first four are small rocky planets; Jupiter and Saturn are gas giants; Uranus and Neptune are ice giants. Pluto was counted as the ninth planet until 2006, when it was reclassified as a dwarf planet."
+    },
+    {
+      "id": "l2",
+      "title": "Planet records",
+      "summary": "Jupiter is the largest planet and Mercury the smallest. Venus is the hottest, because its thick atmosphere traps heat. Saturn has the brightest rings, Mars looks red because of iron oxide (rust) in its dust, and Uranus spins on its side."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001",
+      "lesson": "l1",
+      "type": "ordering",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Order these planets from closest to the Sun (top) to farthest.",
+      "answer": {
+        "order": [
+          "Mercury",
+          "Venus",
+          "Earth",
+          "Mars"
+        ]
+      },
+      "explanation": "The four rocky planets, from the Sun outwards: Mercury, Venus, Earth, Mars.",
+      "variants": [
+        {
+          "prompt": "Order these planets from closest to the Sun (top) to farthest.",
+          "answer": {
+            "order": [
+              "Jupiter",
+              "Saturn",
+              "Uranus",
+              "Neptune"
+            ]
+          },
+          "explanation": "The four giant planets, from the Sun outwards: Jupiter, Saturn, Uranus, Neptune."
+        }
+      ]
+    },
+    {
+      "id": "ex-002",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which planet is closest to the Sun?",
+      "choices": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Earth"
+      ],
+      "answer": {
+        "correct": [
+          1
+        ]
+      },
+      "explanation": "Mercury orbits closest to the Sun, at about 58 million km.",
+      "variants": [
+        {
+          "prompt": "Which planet is farthest from the Sun?",
+          "choices": [
+            "Uranus",
+            "Saturn",
+            "Neptune",
+            "Jupiter"
+          ],
+          "answer": {
+            "correct": [
+              2
+            ]
+          },
+          "explanation": "Neptune, the eighth planet, is about 4.5 billion km from the Sun."
+        }
+      ]
+    },
+    {
+      "id": "ex-003",
+      "lesson": "l1",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "How many planets are there in the Solar System?",
+      "answer": {
+        "value": 8,
+        "tolerance": 0,
+        "unit": null
+      },
+      "explanation": "There are eight. Pluto was reclassified as a dwarf planet in 2006.",
+      "variants": [
+        {
+          "prompt": "What position is Jupiter in, counting outwards from the Sun?",
+          "answer": {
+            "value": 5,
+            "tolerance": 0,
+            "unit": null
+          },
+          "explanation": "Mercury, Venus, Earth, Mars, then Jupiter: fifth."
+        }
+      ]
+    },
+    {
+      "id": "ex-004",
+      "lesson": "l1",
+      "type": "short_text",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which planet comes right after Earth, going outwards from the Sun?",
+      "answer": {
+        "accepted": [
+          "Mars"
+        ],
+        "caseSensitive": false,
+        "accents": false
+      },
+      "explanation": "Earth is the third planet and Mars the fourth.",
+      "variants": [
+        {
+          "prompt": "Which planet comes right before Earth, going outwards from the Sun?",
+          "answer": {
+            "accepted": [
+              "Venus"
+            ],
+            "caseSensitive": false,
+            "accents": false
+          },
+          "explanation": "Venus is the second planet, between Mercury and Earth."
+        }
+      ]
+    },
+    {
+      "id": "ex-005",
+      "lesson": "l1",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Saturn is the sixth planet from the Sun.",
+      "answer": {
+        "value": true
+      },
+      "explanation": "Jupiter is fifth and Saturn sixth.",
+      "variants": [
+        {
+          "prompt": "Uranus is the sixth planet from the Sun.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "Uranus is the seventh; Saturn is the sixth."
+        }
+      ]
+    },
+    {
+      "id": "ex-006",
+      "lesson": "l2",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which is the largest planet?",
+      "choices": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Earth"
+      ],
+      "answer": {
+        "correct": [
+          1
+        ]
+      },
+      "explanation": "Jupiter has more than twice the mass of all the other planets together.",
+      "variants": [
+        {
+          "prompt": "Which is the second largest planet?",
+          "choices": [
+            "Neptune",
+            "Earth",
+            "Saturn",
+            "Uranus"
+          ],
+          "answer": {
+            "correct": [
+              2
+            ]
+          },
+          "explanation": "Saturn is second to Jupiter: about nine times wider than Earth."
+        }
+      ]
+    },
+    {
+      "id": "ex-007",
+      "lesson": "l2",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Venus is hotter than Mercury, even though Mercury is closer to the Sun.",
+      "answer": {
+        "value": true
+      },
+      "explanation": "Venus’s thick carbon dioxide atmosphere traps heat: its surface is about 465 °C, hotter than any part of Mercury.",
+      "variants": [
+        {
+          "prompt": "Mercury is the hottest planet because it is closest to the Sun.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "Venus is the hottest. Mercury has almost no atmosphere, so it loses its heat at night."
+        }
+      ]
+    },
+    {
+      "id": "ex-008",
+      "lesson": "l2",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Saturn is famous for its bright ___, made mostly of pieces of ice.",
+      "answer": {
+        "blanks": [
+          [
+            "rings",
+            "ring"
+          ]
+        ],
+        "accents": false
+      },
+      "explanation": "All four giant planets have rings, but Saturn’s are by far the brightest.",
+      "variants": [
+        {
+          "prompt": "Mars looks red because its dust contains ___ oxide, the same compound as rust.",
+          "answer": {
+            "blanks": [
+              [
+                "iron"
+              ]
+            ],
+            "accents": false
+          },
+          "explanation": "Iron oxide in the dust and rocks gives Mars its nickname, the Red Planet."
+        }
+      ]
+    },
+    {
+      "id": "ex-009",
+      "lesson": "l2",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Match each planet with its record.",
+      "answer": {
+        "pairs": [
+          [
+            "Jupiter",
+            "Largest planet"
+          ],
+          [
+            "Mercury",
+            "Closest to the Sun"
+          ],
+          [
+            "Venus",
+            "Hottest surface"
+          ],
+          [
+            "Uranus",
+            "Spins on its side"
+          ]
+        ]
+      },
+      "explanation": "Uranus is tilted about 98 degrees, so it rolls around the Sun on its side.",
+      "variants": [
+        {
+          "prompt": "Match each planet with what it is known for.",
+          "answer": {
+            "pairs": [
+              [
+                "Earth",
+                "Only planet known to have life"
+              ],
+              [
+                "Neptune",
+                "Farthest from the Sun"
+              ],
+              [
+                "Mars",
+                "Olympus Mons, the tallest volcano"
+              ],
+              [
+                "Saturn",
+                "Lowest density of all planets"
+              ]
+            ]
+          },
+          "explanation": "Olympus Mons on Mars is about 22 km high; Saturn is less dense than water."
+        }
+      ]
+    },
+    {
+      "id": "ex-010",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Which of these planets are gas giants?",
+      "choices": [
+        "Jupiter",
+        "Mars",
+        "Saturn",
+        "Venus"
+      ],
+      "answer": {
+        "correct": [
+          0,
+          2
+        ]
+      },
+      "explanation": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium. Mars and Venus are rocky.",
+      "variants": [
+        {
+          "prompt": "Which of these planets are rocky?",
+          "choices": [
+            "Earth",
+            "Neptune",
+            "Mercury",
+            "Saturn"
+          ],
+          "answer": {
+            "correct": [
+              0,
+              2
+            ]
+          },
+          "explanation": "Mercury, Venus, Earth and Mars are rocky. Neptune is an ice giant and Saturn a gas giant."
+        }
+      ]
+    }
+  ],
+  "session": {
+    "exercisesPerCycle": 10,
+    "passScore": 0.7
+  }
+}

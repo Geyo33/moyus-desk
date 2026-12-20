@@ -1,0 +1,431 @@
+{
+  "format": "desktop-student/topic",
+  "version": 1,
+  "meta": {
+    "title": "Practical Chinese Conversation — Everyday Interactions",
+    "description": "Practice natural B1 Mandarin conversations involving greetings, personal background, daily routines, invitations, appointments, and social interactions.",
+    "level": "B1",
+    "uiLanguage": "en",
+    "targetLanguage": "zh",
+    "tags": ["Mandarin", "conversation", "B1", "daily life", "social interactions"],
+    "createdWith": "GPT-6",
+    "sources": ["general knowledge"]
+  },
+  "lessons": [
+    { "id": "l1", "title": "Greetings and Starting Conversations", "summary": "Learn how to greet people naturally in different social situations and begin conversations beyond simple introductions. Practice asking about someone's recent experiences, responding politely, and choosing expressions appropriate to the relationship." },
+    { "id": "l2", "title": "Personal Background and Getting Acquainted", "summary": "Learn to introduce yourself and discuss where you come from, how long you have lived somewhere, and your personal interests. Practice using conversational questions and sentence patterns to exchange background information naturally." },
+    { "id": "l3", "title": "Daily Routines and Habits", "summary": "Learn to describe regular activities, personal habits, and changes in your routine. Practice frequency expressions, time sequences, and grammatical patterns that distinguish regular habits from ongoing activities." },
+    { "id": "l4", "title": "Making Plans and Appointments", "summary": "Learn to invite people to activities, arrange meeting times, and confirm plans in Mandarin. Practice expressions for discussing availability, negotiating schedules, and making arrangements politely." },
+    { "id": "l5", "title": "Accepting, Declining, and Suggesting Alternatives", "summary": "Learn to respond naturally to invitations by accepting, refusing politely, or proposing another arrangement. Practice tactful explanations, alternative suggestions, and expressions that help maintain friendly relationships." }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001", "lesson": "l1", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "You meet a Chinese friend you haven't seen for several weeks. Which expression is the most natural way to greet them and ask how they have been?",
+      "choices": ["你叫什么名字？", "好久不见！最近怎么样？", "你是哪国人？", "你每天几点起床？"],
+      "answer": { "correct": [1] },
+      "explanation": "好久不见 means 'long time no see', while 最近怎么样 asks how someone has been recently. Together, they form a natural greeting between acquaintances.",
+      "variants": [
+        {
+          "prompt": "You see a colleague who has just returned from a vacation. Which question naturally starts a conversation about their trip?",
+          "choices": ["你什么时候出生的？", "你为什么不工作？", "你旅行回来啦？玩得怎么样？", "你会写多少汉字？"],
+          "answer": { "correct": [2] },
+          "explanation": "你旅行回来啦？玩得怎么样？ acknowledges the person's return and invites them to talk about their travel experience."
+        },
+        {
+          "prompt": "You meet a friend who recently started a new job. Which question is the most appropriate conversation starter?",
+          "choices": ["你把工作做完了吗？", "你为什么换了电话号码？", "你昨天吃了什么？", "听说你换工作了，新工作怎么样？"],
+          "answer": { "correct": [3] },
+          "explanation": "听说你换工作了，新工作怎么样？ naturally shows interest in a friend's recent life change."
+        }
+      ]
+    },
+    {
+      "id": "ex-002", "lesson": "l1", "type": "true_false", "grading": "auto", "difficulty": 1,
+      "prompt": "True or false: In an informal conversation, 最近忙不忙？ is a natural way to ask whether someone has been busy lately.",
+      "answer": { "value": true },
+      "explanation": "最近忙不忙？ uses an affirmative-negative question to ask whether someone has been busy recently.",
+      "variants": [
+        {
+          "prompt": "True or false: The expression 好久不见 is normally used when greeting someone you see every morning.",
+          "answer": { "value": false },
+          "explanation": "好久不见 is used when people have not met for a relatively long time, not when they see each other daily."
+        },
+        {
+          "prompt": "True or false: The expression 最近过得怎么样？ can be used to ask how someone's life has been going recently.",
+          "answer": { "value": true },
+          "explanation": "最近过得怎么样？ asks how someone has been getting along in their life recently."
+        }
+      ]
+    },
+    {
+      "id": "ex-003", "lesson": "l1", "type": "cloze", "grading": "auto", "difficulty": 1,
+      "prompt": "Complete the natural reply to a friend's greeting. A: 最近怎么样？ B: ___，就是工作有点儿忙。 (Meaning: 'Pretty good, it's just that work is a little busy.')",
+      "answer": { "blanks": [["还不错", "挺好的", "挺不错的", "还可以", "还好"]] },
+      "explanation": "还不错 and similar expressions give a generally positive response before introducing a minor difficulty with 就是.",
+      "variants": [
+        {
+          "prompt": "Complete the conversation with a natural expression meaning 'It's been quite a long time.' A: 我们差不多一年没见了！ B: 是啊，___！",
+          "answer": { "blanks": [["好久不见"]] },
+          "explanation": "好久不见 is an appropriate response when two people have not seen each other for a long time."
+        },
+        {
+          "prompt": "Complete the reply with an expression meaning 'not bad'. A: 你最近身体怎么样？ B: ___，谢谢关心。",
+          "answer": { "blanks": [["还不错", "还可以", "还好", "挺好的", "不错"]] },
+          "explanation": "还不错 and other positive expressions can describe one's condition, while 谢谢关心 thanks the other person for asking."
+        }
+      ]
+    },
+    {
+      "id": "ex-004", "lesson": "l1", "type": "matching", "grading": "auto", "difficulty": 2,
+      "prompt": "Match each Mandarin conversational expression with its English meaning.",
+      "answer": { "pairs": [["你最近在忙什么？", "What have you been busy with lately?"], ["有空一起吃个饭吧。", "Let's have a meal together when you're free."], ["原来是这样！", "Oh, so that's how it is!"], ["真的啊？", "Really?"]] },
+      "explanation": "These expressions help speakers initiate conversations, suggest social activities, acknowledge explanations, and show interest.",
+      "variants": [
+        {
+          "prompt": "Match each natural Chinese conversation response with its communicative function.",
+          "answer": { "pairs": [["那太好了！", "Expressing happiness about good news"], ["辛苦了！", "Acknowledging someone's hard work"], ["没关系。", "Reassuring someone after an apology"], ["你说得对。", "Agreeing with someone's statement"]] },
+          "explanation": "Short conversational responses often express social attitudes and help conversations flow naturally."
+        }
+      ]
+    },
+    {
+      "id": "ex-005", "lesson": "l2", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "A new acquaintance asks: 你在中国住了多久？ Which response directly and naturally answers the question?",
+      "choices": ["我已经在中国住了两年了。", "我明天去中国旅游。", "我以前很喜欢中国菜。", "我有两个中国朋友。"],
+      "answer": { "correct": [0] },
+      "explanation": "我已经在中国住了两年了 expresses an ongoing situation that began two years ago and continues to the present.",
+      "variants": [
+        {
+          "prompt": "Someone asks: 你学中文多长时间了？ Which answer says that you have studied Chinese for three years and are still studying?",
+          "choices": ["我三年以后开始学中文。", "我学中文以前很忙。", "我明年学三年中文。", "我已经学了三年中文了。"],
+          "answer": { "correct": [3] },
+          "explanation": "我已经学了三年中文了 describes an activity that started three years ago and continues now."
+        },
+        {
+          "prompt": "A classmate asks: 你什么时候开始对中国文化感兴趣的？ Which answer means 'I became interested in Chinese culture when I was in high school'?",
+          "choices": ["我高中毕业以后就不感兴趣了。", "我上高中的时候就对中国文化感兴趣了。", "我高中毕业以前没学过中文。", "我现在才开始上高中。"],
+          "answer": { "correct": [1] },
+          "explanation": "我上高中的时候就对中国文化感兴趣了 identifies the period when the interest began."
+        }
+      ]
+    },
+    {
+      "id": "ex-006", "lesson": "l2", "type": "cloze", "grading": "auto", "difficulty": 1,
+      "prompt": "Complete the sentence with the structure meaning 'not only... but also...': 我___会说英语，___会说一点儿中文。",
+      "answer": { "blanks": [["不但", "不仅"], ["还", "而且", "也"]] },
+      "explanation": "不但/不仅...还/而且/也... connects two abilities and emphasizes that the speaker has both.",
+      "variants": [
+        {
+          "prompt": "Complete the introduction using the structure 'although... nevertheless...': ___我不是中国人，___我对中国文化很感兴趣。",
+          "answer": { "blanks": [["虽然"], ["但是", "但", "可是", "不过"]] },
+          "explanation": "虽然...但是... introduces a contrast between the speaker's background and interests."
+        },
+        {
+          "prompt": "Complete the personal introduction using the structure 'because... therefore...': ___我喜欢认识不同国家的人，___我参加了这个语言交流活动。",
+          "answer": { "blanks": [["因为"], ["所以"]] },
+          "explanation": "因为...所以... connects the reason for participating with the decision to join the activity."
+        }
+      ]
+    },
+    {
+      "id": "ex-007", "lesson": "l2", "type": "short_text", "grading": "auto", "difficulty": 2,
+      "prompt": "Translate into Simplified Chinese using 对...感兴趣: 'I am very interested in Chinese history.' Write one complete sentence.",
+      "answer": {
+        "accepted": ["我对中国历史很感兴趣。", "我对中国历史非常感兴趣。", "我对中国的历史很感兴趣。", "我对中国的历史非常感兴趣。", "我对中国历史很感兴趣", "我对中国历史非常感兴趣", "我对中国的历史很感兴趣", "我对中国的历史非常感兴趣"],
+        "caseSensitive": false, "accents": true
+      },
+      "explanation": "The pattern is subject + 对 + topic + 很/非常感兴趣, where 对 introduces the subject of one's interest.",
+      "variants": [
+        {
+          "prompt": "Translate into Simplified Chinese using 对...感兴趣: 'My younger sister is very interested in Chinese music.' Write one complete sentence.",
+          "answer": {
+            "accepted": ["我妹妹对中国音乐很感兴趣。", "我妹妹对中国音乐非常感兴趣。", "我的妹妹对中国音乐很感兴趣。", "我的妹妹对中国音乐非常感兴趣。", "我妹妹对中国的音乐很感兴趣。", "我的妹妹对中国的音乐很感兴趣。", "我妹妹对中国音乐很感兴趣", "我妹妹对中国音乐非常感兴趣", "我的妹妹对中国音乐很感兴趣", "我的妹妹对中国音乐非常感兴趣", "我妹妹对中国的音乐很感兴趣", "我的妹妹对中国的音乐很感兴趣"],
+            "caseSensitive": false, "accents": true
+          },
+          "explanation": "我妹妹对中国音乐很感兴趣 uses 对...感兴趣 to describe another person's interests."
+        }
+      ]
+    },
+    {
+      "id": "ex-008", "lesson": "l2", "type": "open", "grading": "llm", "difficulty": 3,
+      "prompt": "You are meeting a new Chinese language-exchange partner. Write a short self-introduction in Simplified Chinese (approximately 50–80 Chinese characters). Include your background, your experience learning Chinese, and at least one personal interest. Finish with a natural question to continue the conversation.",
+      "maxWords": 120,
+      "answer": {
+        "reference": "你好！我叫安娜，来自法国，现在住在波尔多。我已经学了三年中文了，因为我对中国文化很感兴趣。平时我喜欢看电影和做饭。你呢？你平时喜欢做什么？",
+        "rubric": [
+          { "point": "Introduces the speaker clearly and provides relevant personal background in understandable Chinese.", "weight": 2 },
+          { "point": "Describes Chinese-learning experience and at least one personal interest.", "weight": 3 },
+          { "point": "Uses grammatical structures and vocabulary appropriate to B1, with errors that do not significantly obstruct understanding.", "weight": 3 },
+          { "point": "Ends with a natural question inviting the other person to respond.", "weight": 2 }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "A successful introduction combines background information, language-learning experience, personal interests, and an invitation for the other person to participate.",
+      "variants": [
+        {
+          "prompt": "Write a short introduction in Simplified Chinese (approximately 50–80 Chinese characters) for a new colleague. Mention where you are from, what you currently do, why you are interested in Chinese, and ask one friendly question.",
+          "maxWords": 120,
+          "answer": {
+            "reference": "你好！我叫马克，来自加拿大，现在在一家国际公司工作。我学中文是因为我希望以后能跟中国同事交流。我平时也喜欢旅游。你在这家公司工作多久了？",
+            "rubric": [
+              { "point": "Introduces personal origin and current occupation clearly.", "weight": 2 },
+              { "point": "Explains motivation for learning Chinese.", "weight": 3 },
+              { "point": "Uses understandable B1-level vocabulary and sentence structures.", "weight": 3 },
+              { "point": "Includes a relevant, friendly follow-up question.", "weight": 2 }
+            ],
+            "passMark": 0.6
+          },
+          "explanation": "A workplace introduction should provide relevant personal information, explain motivation, and encourage a friendly exchange."
+        }
+      ]
+    },
+    {
+      "id": "ex-009", "lesson": "l3", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "Which sentence most naturally expresses the habit 'I usually take the subway to work'?",
+      "choices": ["我刚才坐地铁去上班。", "我正在坐地铁去上班。", "我平时坐地铁去上班。", "我昨天坐地铁去上班了。"],
+      "answer": { "correct": [2] },
+      "explanation": "平时 indicates what someone normally or habitually does, unlike expressions referring to a specific past or ongoing action.",
+      "variants": [
+        {
+          "prompt": "Which sentence means 'I occasionally go swimming on weekends'?",
+          "choices": ["我周末必须去游泳。", "我周末已经去游泳了。", "我周末从来不去游泳。", "我周末偶尔去游泳。"],
+          "answer": { "correct": [3] },
+          "explanation": "偶尔 expresses occasional frequency and is suitable for describing an irregular habit."
+        },
+        {
+          "prompt": "Which sentence expresses the habit 'After dinner, I often take a walk'?",
+          "choices": ["吃完晚饭以后，我经常去散步。", "吃晚饭的时候，我正在散步。", "吃完晚饭以后，我昨天去散步了。", "吃晚饭以前，我从来不散步。"],
+          "answer": { "correct": [0] },
+          "explanation": "经常 signals frequency, and 吃完晚饭以后 identifies when the habitual action takes place."
+        }
+      ]
+    },
+    {
+      "id": "ex-010", "lesson": "l3", "type": "cloze", "grading": "auto", "difficulty": 2,
+      "prompt": "Complete the sentence with the expression meaning 'while': 我喜欢___做饭___听音乐。 (I like listening to music while cooking.)",
+      "answer": { "blanks": [["一边"], ["一边"]] },
+      "explanation": "一边...一边... describes two activities taking place at the same time.",
+      "variants": [
+        {
+          "prompt": "Complete the sentence using the structure for two simultaneous activities: 她喜欢___跑步___听播客。 (She likes listening to podcasts while running.)",
+          "answer": { "blanks": [["一边"], ["一边"]] },
+          "explanation": "一边跑步一边听播客 describes running and listening as simultaneous activities."
+        },
+        {
+          "prompt": "Complete the sentence using the structure for simultaneous activities: 他每天早上___吃早饭___看新闻。 (He reads the news while eating breakfast every morning.)",
+          "answer": { "blanks": [["一边"], ["一边"]] },
+          "explanation": "一边...一边... links two actions that happen simultaneously as part of a daily routine."
+        }
+      ]
+    },
+    {
+      "id": "ex-011", "lesson": "l3", "type": "true_false", "grading": "auto", "difficulty": 1,
+      "prompt": "True or false: In 我以前每天喝咖啡，现在改喝茶了, 以前 refers to a previous habit, while 现在 introduces the current situation.",
+      "answer": { "value": true },
+      "explanation": "以前 refers to the past, and 现在 introduces the present. The sentence contrasts a previous coffee-drinking habit with the current preference for tea.",
+      "variants": [
+        {
+          "prompt": "True or false: In 我最近开始每天锻炼身体, 最近 means 'a long time ago'.",
+          "answer": { "value": false },
+          "explanation": "最近 means 'recently' or 'lately'; it does not refer to the distant past."
+        },
+        {
+          "prompt": "True or false: In 我不再每天熬夜了, 不再 indicates that the speaker has stopped staying up late every day.",
+          "answer": { "value": true },
+          "explanation": "不再 means 'no longer', indicating that a previous habit has stopped."
+        }
+      ]
+    },
+    {
+      "id": "ex-012", "lesson": "l3", "type": "ordering", "grading": "auto", "difficulty": 2,
+      "prompt": "Arrange these Chinese fragments into one natural sentence meaning 'After getting up every morning, I first drink a glass of water.' Use all fragments once.",
+      "answer": { "order": ["我", "每天早上起床以后", "先", "喝", "一杯水"] },
+      "explanation": "The sentence follows the pattern subject + time expression + sequencing adverb + verb + object.",
+      "variants": [
+        {
+          "prompt": "Arrange the fragments into the sentence 'I usually prepare tomorrow's lunch before going to bed.' Use all fragments once.",
+          "answer": { "order": ["我", "一般", "睡觉前", "准备", "第二天的午饭"] },
+          "explanation": "一般 describes habitual frequency, while 睡觉前 places the activity before going to sleep."
+        }
+      ]
+    },
+    {
+      "id": "ex-013", "lesson": "l4", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "You want to invite a friend to watch a film on Saturday evening. Which sentence is the most natural and friendly?",
+      "choices": ["你星期六晚上为什么没有看电影？", "星期六晚上我们一起去看电影，好吗？", "你星期六晚上已经看过电影了吗？", "你必须星期六晚上去看电影。"],
+      "answer": { "correct": [1] },
+      "explanation": "我们一起去看电影，好吗？ is a friendly invitation that allows the listener to accept or decline.",
+      "variants": [
+        {
+          "prompt": "You would like to invite a classmate to have lunch together tomorrow. Which sentence is most appropriate?",
+          "choices": ["你明天中午吃过饭了吗？", "你明天中午为什么不吃饭？", "明天中午有空吗？我们一起吃饭吧。", "你明天中午必须自己做饭。"],
+          "answer": { "correct": [2] },
+          "explanation": "有空吗？ checks the person's availability, while 一起吃饭吧 makes a friendly suggestion."
+        },
+        {
+          "prompt": "You want to invite a friend to visit a museum together on Sunday. Which sentence is the most natural?",
+          "choices": ["你星期天参观过哪个博物馆？", "你星期天不能去博物馆吗？", "你星期天已经参观了博物馆。", "星期天要不要一起去参观博物馆？"],
+          "answer": { "correct": [3] },
+          "explanation": "要不要...？ is a common conversational pattern for making invitations and suggestions."
+        }
+      ]
+    },
+    {
+      "id": "ex-014", "lesson": "l4", "type": "cloze", "grading": "auto", "difficulty": 2,
+      "prompt": "Complete the conversation with the word meaning 'convenient' or 'suitable': A: 我们明天下午三点见面，你___吗？ B: 没问题，三点见！",
+      "answer": { "blanks": [["方便"]] },
+      "explanation": "方便 is frequently used to ask whether a particular time or arrangement is convenient for someone.",
+      "variants": [
+        {
+          "prompt": "Complete the conversation with the word meaning 'free/available': A: 你这个周末有___吗？ B: 有，我们可以一起出去。",
+          "answer": { "blanks": [["空", "时间"]] },
+          "explanation": "有空 and 有时间 both express availability, making them useful when arranging social activities."
+        },
+        {
+          "prompt": "Complete the sentence with the word meaning 'appointment': 我想跟王老师___一个时间，讨论一下我的学习计划。",
+          "answer": { "blanks": [["约", "约定"]] },
+          "explanation": "约一个时间 and 约定一个时间 mean to arrange a time for a meeting or discussion."
+        }
+      ]
+    },
+    {
+      "id": "ex-015", "lesson": "l4", "type": "matching", "grading": "auto", "difficulty": 2,
+      "prompt": "Match each Mandarin scheduling expression with its meaning.",
+      "answer": { "pairs": [["提前半个小时", "Half an hour earlier"], ["推迟到下周", "Postpone until next week"], ["改成星期五", "Change it to Friday"], ["按时到达", "Arrive on time"]] },
+      "explanation": "提前, 推迟, 改成, and 按时 are useful for negotiating and confirming appointments.",
+      "variants": [
+        {
+          "prompt": "Match each Chinese phrase used in arranging meetings with its English meaning.",
+          "answer": { "pairs": [["确定时间", "Confirm the time"], ["换个地方", "Choose a different place"], ["临时有事", "Have something unexpected to deal with"], ["保持联系", "Keep in touch"]] },
+          "explanation": "These expressions help speakers coordinate plans and communicate unexpected changes."
+        }
+      ]
+    },
+    {
+      "id": "ex-016", "lesson": "l4", "type": "open", "grading": "llm", "difficulty": 3,
+      "prompt": "Write a short WeChat message in Simplified Chinese (approximately 40–70 Chinese characters). Invite a Chinese-speaking friend to an activity this weekend. Mention the activity, proposed day and time, meeting place, and ask whether the arrangement is convenient.",
+      "maxWords": 110,
+      "answer": {
+        "reference": "嗨，小王！这个星期六下午你有空吗？我想邀请你一起去看电影。我们下午两点在地铁站门口见面，怎么样？如果你不方便，我们也可以换个时间。",
+        "rubric": [
+          { "point": "Clearly invites the friend to a specific activity.", "weight": 2 },
+          { "point": "Includes a proposed day, time, and meeting place.", "weight": 3 },
+          { "point": "Asks about availability or convenience and uses a friendly tone.", "weight": 3 },
+          { "point": "Uses understandable and reasonably accurate B1-level Chinese.", "weight": 2 }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "An effective invitation gives the recipient the essential practical details while leaving room for discussion or changes.",
+      "variants": [
+        {
+          "prompt": "Write a short message in Simplified Chinese (approximately 40–70 Chinese characters) inviting a classmate to study together. Suggest a day, time, and location, explain what you want to review, and ask for confirmation.",
+          "maxWords": 110,
+          "answer": {
+            "reference": "你好，小李！我们下周有中文考试，你想不想一起复习？星期三下午四点在学校图书馆见面怎么样？我们可以练习口语和复习生词。你有时间吗？",
+            "rubric": [
+              { "point": "Makes a clear invitation to study together.", "weight": 2 },
+              { "point": "Gives a specific day, time, and location.", "weight": 3 },
+              { "point": "Explains the proposed study activity and requests confirmation.", "weight": 3 },
+              { "point": "Uses clear and appropriate B1-level Chinese.", "weight": 2 }
+            ],
+            "passMark": 0.6
+          },
+          "explanation": "A study invitation should communicate the purpose of the meeting as well as its practical arrangements."
+        }
+      ]
+    },
+    {
+      "id": "ex-017", "lesson": "l5", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "Your friend invites you to dinner, but you are busy that evening. Which response declines politely and suggests another time?",
+      "choices": ["不好意思，今天晚上我有事，改天可以吗？", "我不喜欢跟你一起吃饭。", "你为什么总是邀请我？", "我已经吃过晚饭了，所以昨天不能去。"],
+      "answer": { "correct": [0] },
+      "explanation": "不好意思 softens the refusal, 今天晚上我有事 explains the reason, and 改天可以吗？ proposes another occasion.",
+      "variants": [
+        {
+          "prompt": "A colleague asks you to join an activity, but you have another appointment. Which reply is both polite and natural?",
+          "choices": ["我不想跟同事说话。", "你们的活动一定不好玩。", "你不用再问我了。", "谢谢邀请，不过我已经有安排了，下次吧！"],
+          "answer": { "correct": [3] },
+          "explanation": "谢谢邀请 expresses appreciation, 不过 introduces the reason for declining, and 下次吧 keeps the relationship friendly."
+        },
+        {
+          "prompt": "A friend invites you to a party, but you need to prepare for an exam. Which reply is appropriate?",
+          "choices": ["你应该取消这个聚会。", "真不好意思，我得准备考试，这次去不了了。", "你的聚会为什么总是在晚上？", "我参加聚会的时候应该考试。"],
+          "answer": { "correct": [1] },
+          "explanation": "真不好意思 and 这次去不了了 provide a tactful refusal with a clear explanation."
+        }
+      ]
+    },
+    {
+      "id": "ex-018", "lesson": "l5", "type": "true_false", "grading": "auto", "difficulty": 2,
+      "prompt": "True or false: In the response 好啊，那就这么定了！, the speaker is accepting a proposed arrangement and confirming it.",
+      "answer": { "value": true },
+      "explanation": "好啊 expresses agreement, and 那就这么定了 means that the arrangement is settled.",
+      "variants": [
+        {
+          "prompt": "True or false: In the response 恐怕我明天没办法参加, 恐怕 makes the refusal sound more direct and demanding.",
+          "answer": { "value": false },
+          "explanation": "恐怕 usually softens an unfavorable statement by expressing regret or hesitation."
+        },
+        {
+          "prompt": "True or false: In the response 这次就算了吧，下次再说, the speaker is firmly confirming attendance at the current event.",
+          "answer": { "value": false },
+          "explanation": "这次就算了吧 suggests skipping the current occasion, while 下次再说 leaves the possibility of a future arrangement open."
+        }
+      ]
+    },
+    {
+      "id": "ex-019", "lesson": "l5", "type": "short_text", "grading": "auto", "difficulty": 2,
+      "prompt": "Translate the following sentence into Simplified Chinese using 要不: 'How about we meet tomorrow instead?' Write one complete, natural suggestion.",
+      "answer": {
+        "accepted": ["要不我们明天见面吧？", "要不我们改成明天见面吧？", "要不我们明天再见面吧？", "要不我们改到明天见面吧？", "要不我们明天见吧？", "要不我们明天见面吧。", "要不我们改成明天见面吧。", "要不我们明天再见面吧。", "要不我们改到明天见面吧。", "要不我们明天见吧。", "要不我们明天见面吧", "要不我们改成明天见面吧", "要不我们明天再见面吧", "要不我们改到明天见面吧", "要不我们明天见吧"],
+        "caseSensitive": false, "accents": true
+      },
+      "explanation": "要不 is a common spoken expression for proposing an alternative, and 吧 makes the suggestion sound natural and less forceful.",
+      "variants": [
+        {
+          "prompt": "Translate into Simplified Chinese using 要不: 'How about we go on Sunday instead?' Write a natural conversational suggestion.",
+          "answer": {
+            "accepted": ["要不我们星期天去吧？", "要不我们周日去吧？", "要不我们周天去吧？", "要不我们改成星期天去吧？", "要不我们改到星期天去吧？", "要不我们星期天再去吧？", "要不我们星期天去吧。", "要不我们周日去吧。", "要不我们周天去吧。", "要不我们改成星期天去吧。", "要不我们改到星期天去吧。", "要不我们星期天再去吧。", "要不我们星期天去吧", "要不我们周日去吧", "要不我们周天去吧", "要不我们改成星期天去吧", "要不我们改到星期天去吧", "要不我们星期天再去吧"],
+            "caseSensitive": false, "accents": true
+          },
+          "explanation": "要不我们星期天去吧？ proposes Sunday as an alternative day for the activity."
+        }
+      ]
+    },
+    {
+      "id": "ex-020", "lesson": "l5", "type": "open", "grading": "llm", "difficulty": 3,
+      "prompt": "Your Chinese friend sends: '明天晚上七点一起吃火锅，好吗？' You cannot attend because you have to work late. Write a natural WeChat reply in Simplified Chinese (approximately 40–70 Chinese characters). Politely decline, give your reason, suggest another day, and ask whether your friend is available.",
+      "maxWords": 110,
+      "answer": {
+        "reference": "不好意思，明天晚上我得加班，可能没办法一起吃火锅了。谢谢你邀请我！要不我们星期六晚上去吧？那天我应该有时间。你星期六方便吗？",
+        "rubric": [
+          { "point": "Declines the invitation clearly and politely.", "weight": 3 },
+          { "point": "Explains that working late prevents attendance.", "weight": 2 },
+          { "point": "Proposes a specific alternative day and asks about the friend's availability.", "weight": 3 },
+          { "point": "Uses natural conversational Chinese with suitable vocabulary and grammar.", "weight": 2 }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "A polite refusal acknowledges the invitation, explains the scheduling conflict, and offers a concrete alternative that allows the conversation to continue.",
+      "variants": [
+        {
+          "prompt": "Your friend writes: '星期六下午我们一起去爬山吧！' You would like to go, but you have an appointment on Saturday. Write a reply in Simplified Chinese (approximately 40–70 Chinese characters). Express interest, explain the problem, suggest Sunday morning, and ask whether that works.",
+          "maxWords": 110,
+          "answer": {
+            "reference": "好主意！我也很想去爬山，不过星期六下午我已经约了朋友。要不我们星期天早上去吧？天气应该不错，而且我那天有空。你觉得怎么样？",
+            "rubric": [
+              { "point": "Expresses interest in the proposed activity.", "weight": 2 },
+              { "point": "Explains the Saturday scheduling conflict.", "weight": 2 },
+              { "point": "Suggests Sunday morning and asks whether the alternative is acceptable.", "weight": 3 },
+              { "point": "Maintains a friendly tone and uses understandable B1-level Chinese.", "weight": 3 }
+            ],
+            "passMark": 0.6
+          },
+          "explanation": "Expressing enthusiasm before explaining a conflict makes the response more friendly, while suggesting another time keeps the plan possible."
+        }
+      ]
+    }
+  ],
+  "session": { "exercisesPerCycle": 20, "passScore": 0.7 }
+}

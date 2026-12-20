@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.svelte-kit/
+target/
+**/src-tauri/gen/schemas/
+vite.config.*.timestamp-*
+
+# Secrets and local state (never commit)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.stackdump
+
+# Agent scratch
+.superpowers/

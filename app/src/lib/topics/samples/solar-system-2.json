@@ -1,0 +1,344 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "a5bc3dfb-476c-4a27-a898-6508fd681b59",
+    "title": "The Solar System 2: the Sun and the Moon",
+    "description": "Our star and our Moon: what the Sun is made of, sunlight, Moon phases and eclipses.",
+    "level": "Beginner",
+    "uiLanguage": "en",
+    "targetLanguage": null,
+    "tags": [
+      "astronomy",
+      "solar system",
+      "science"
+    ],
+    "createdWith": "Claude",
+    "sources": [
+      "general knowledge"
+    ]
+  },
+  "series": {
+    "id": "10f89119-1430-40a0-ba73-5c32aac66497",
+    "part": 2,
+    "of": 3
+  },
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "The Sun",
+      "summary": "The Sun is a star, about 4.6 billion years old, and holds about 99.8% of the Solar System’s mass. It is about three quarters hydrogen and one quarter helium. Its light takes about 8 minutes 20 seconds to reach Earth. Its glowing outer atmosphere, the corona, shows during a total solar eclipse; sunspots are cooler, darker areas on its surface."
+    },
+    {
+      "id": "l2",
+      "title": "Earth’s Moon",
+      "summary": "The Moon shines with reflected sunlight. It turns once on its axis each time it goes around Earth, so it always shows us the same face. Its phases repeat about every 29.5 days: new Moon, first quarter, full Moon, last quarter. In a solar eclipse the Moon hides the Sun; in a lunar eclipse Earth’s shadow falls on the Moon. People first walked on it in 1969 (Apollo 11)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001",
+      "lesson": "l1",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "The Sun is a star.",
+      "answer": {
+        "value": true
+      },
+      "explanation": "The Sun is a fairly ordinary star; it only looks so bright because it is so close.",
+      "variants": [
+        {
+          "prompt": "The Sun is the largest star in our galaxy.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "Many stars are far larger; some red supergiants are over a thousand times wider than the Sun."
+        }
+      ]
+    },
+    {
+      "id": "ex-002",
+      "lesson": "l1",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "About how many minutes does sunlight take to reach Earth?",
+      "answer": {
+        "value": 8,
+        "tolerance": 1,
+        "unit": "minutes"
+      },
+      "explanation": "Light covers the 150 million km from the Sun in about 8 minutes 20 seconds.",
+      "variants": [
+        {
+          "prompt": "About how old is the Sun, in billions of years?",
+          "answer": {
+            "value": 4.6,
+            "tolerance": 0.2,
+            "unit": "billion years"
+          },
+          "explanation": "The Sun formed about 4.6 billion years ago, together with the rest of the Solar System."
+        }
+      ]
+    },
+    {
+      "id": "ex-003",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "What is the Sun mostly made of?",
+      "choices": [
+        "Hydrogen",
+        "Iron",
+        "Oxygen",
+        "Carbon"
+      ],
+      "answer": {
+        "correct": [
+          0
+        ]
+      },
+      "explanation": "About three quarters of the Sun’s mass is hydrogen, which it fuses into helium.",
+      "variants": [
+        {
+          "prompt": "What is the second most common element in the Sun?",
+          "choices": [
+            "Carbon",
+            "Helium",
+            "Nitrogen",
+            "Neon"
+          ],
+          "answer": {
+            "correct": [
+              1
+            ]
+          },
+          "explanation": "Helium makes up about a quarter of the Sun; everything else together is about 2%."
+        }
+      ]
+    },
+    {
+      "id": "ex-004",
+      "lesson": "l1",
+      "type": "short_text",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "What do we call the Sun’s glowing outer atmosphere, seen around the Moon during a total solar eclipse?",
+      "answer": {
+        "accepted": [
+          "corona"
+        ],
+        "caseSensitive": false,
+        "accents": false
+      },
+      "explanation": "The corona is usually hidden by the Sun’s glare; an eclipse blocks the bright disc.",
+      "variants": [
+        {
+          "prompt": "What do we call the dark, cooler patches that appear on the Sun’s surface?",
+          "answer": {
+            "accepted": [
+              "sunspots",
+              "sunspot",
+              "sun spots",
+              "sun spot"
+            ],
+            "caseSensitive": false,
+            "accents": false
+          },
+          "explanation": "Sunspots look dark only because they are cooler than the surface around them."
+        }
+      ]
+    },
+    {
+      "id": "ex-005",
+      "lesson": "l1",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "The Sun holds more than 99% of all the mass in the Solar System.",
+      "answer": {
+        "value": true
+      },
+      "explanation": "About 99.8%; Jupiter holds most of the rest.",
+      "variants": [
+        {
+          "prompt": "Jupiter holds more mass than the Sun.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "The Sun is about a thousand times more massive than Jupiter."
+        }
+      ]
+    },
+    {
+      "id": "ex-006",
+      "lesson": "l2",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "About how many days does the Moon take to go through all its phases, from one new Moon to the next?",
+      "answer": {
+        "value": 29.5,
+        "tolerance": 0.5,
+        "unit": "days"
+      },
+      "explanation": "The cycle of phases takes about 29.5 days, which is where the idea of a month comes from.",
+      "variants": [
+        {
+          "prompt": "In what year did people first walk on the Moon?",
+          "answer": {
+            "value": 1969,
+            "tolerance": 0,
+            "unit": null
+          },
+          "explanation": "Neil Armstrong and Buzz Aldrin landed with Apollo 11 in July 1969."
+        }
+      ]
+    },
+    {
+      "id": "ex-007",
+      "lesson": "l2",
+      "type": "ordering",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Put these Moon phases in order, starting from the new Moon (top).",
+      "answer": {
+        "order": [
+          "New Moon",
+          "First quarter",
+          "Full Moon",
+          "Last quarter"
+        ]
+      },
+      "explanation": "The sunlit part we see grows from new Moon to full Moon, then shrinks again.",
+      "variants": [
+        {
+          "prompt": "Order these from smallest (top) to largest.",
+          "answer": {
+            "order": [
+              "The Moon",
+              "Earth",
+              "Jupiter",
+              "The Sun"
+            ]
+          },
+          "explanation": "Earth is about four times wider than the Moon, Jupiter about 11 times wider than Earth, and the Sun about 10 times wider than Jupiter."
+        }
+      ]
+    },
+    {
+      "id": "ex-008",
+      "lesson": "l2",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "During a total solar ___, the Moon passes in front of the Sun and hides it.",
+      "answer": {
+        "blanks": [
+          [
+            "eclipse"
+          ]
+        ],
+        "accents": false
+      },
+      "explanation": "From Earth the Moon and the Sun look almost the same size, so the Moon can just cover the Sun.",
+      "variants": [
+        {
+          "prompt": "The Moon always shows the same ___ to Earth, because it turns once on its axis each time it goes around us.",
+          "answer": {
+            "blanks": [
+              [
+                "face",
+                "side"
+              ]
+            ],
+            "accents": false
+          },
+          "explanation": "This is called tidal locking; the far side was first photographed by a spacecraft in 1959."
+        }
+      ]
+    },
+    {
+      "id": "ex-009",
+      "lesson": "l2",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "The far side of the Moon is always dark.",
+      "answer": {
+        "value": false
+      },
+      "explanation": "The far side gets as much sunlight as the near side; we just never see it from Earth.",
+      "variants": [
+        {
+          "prompt": "The Moon makes its own light.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "Moonlight is sunlight reflected off the Moon’s surface."
+        }
+      ]
+    },
+    {
+      "id": "ex-010",
+      "lesson": "l1",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Match each term with its meaning.",
+      "answer": {
+        "pairs": [
+          [
+            "Corona",
+            "The Sun’s outer atmosphere"
+          ],
+          [
+            "Sunspot",
+            "A cooler, darker area on the Sun"
+          ],
+          [
+            "Full Moon",
+            "The whole sunlit side faces Earth"
+          ],
+          [
+            "Lunar eclipse",
+            "Earth’s shadow falls on the Moon"
+          ]
+        ]
+      },
+      "explanation": "A lunar eclipse can only happen at full Moon, a solar eclipse only at new Moon.",
+      "variants": [
+        {
+          "prompt": "Match each term with its meaning.",
+          "answer": {
+            "pairs": [
+              [
+                "Apollo 11",
+                "First crewed Moon landing"
+              ],
+              [
+                "Neil Armstrong",
+                "First person to walk on the Moon"
+              ],
+              [
+                "Tides",
+                "Mostly caused by the Moon’s gravity"
+              ],
+              [
+                "Solar wind",
+                "Particles streaming out from the Sun"
+              ]
+            ]
+          },
+          "explanation": "The Moon’s pull raises the oceans slightly on the sides of Earth nearest to and farthest from it."
+        }
+      ]
+    }
+  ],
+  "session": {
+    "exercisesPerCycle": 10,
+    "passScore": 0.7
+  }
+}

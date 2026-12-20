@@ -1,0 +1,294 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "title": "Open-only test: everyday science",
+    "description": "Ten open questions to test the open-only Study this message.",
+    "level": "beginner",
+    "uiLanguage": "en",
+    "targetLanguage": null,
+    "tags": [
+      "science",
+      "test"
+    ],
+    "createdWith": "hand-written test file",
+    "sources": [
+      "general knowledge"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "Everyday science",
+      "summary": "Short explanations of everyday science facts."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 1,
+      "prompt": "Explain in your own words why the sky looks blue during the day.",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Sunlight is scattered by air molecules; short blue wavelengths scatter much more than red (Rayleigh scattering), so blue light reaches our eyes from all directions.",
+        "rubric": [
+          {
+            "point": "Mentions scattering of sunlight by the air",
+            "weight": 1
+          },
+          {
+            "point": "Says blue (short wavelength) light is scattered more than red",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Sunlight is scattered by air molecules; short blue wavelengths scatter much more than red (Rayleigh scattering), so blue light reaches our eyes from all directions.",
+      "variants": []
+    },
+    {
+      "id": "ex-002",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 2,
+      "prompt": "Why do we have seasons on Earth?",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Earth's axis is tilted about 23.5°, so through the year each hemisphere gets sunlight at a steeper or shallower angle and for more or fewer hours.",
+        "rubric": [
+          {
+            "point": "Mentions the tilt of Earth's axis",
+            "weight": 1
+          },
+          {
+            "point": "Links it to the angle or duration of sunlight",
+            "weight": 1
+          },
+          {
+            "point": "Does not claim it is due to distance from the Sun",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Earth's axis is tilted about 23.5°, so through the year each hemisphere gets sunlight at a steeper or shallower angle and for more or fewer hours.",
+      "variants": []
+    },
+    {
+      "id": "ex-003",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 3,
+      "prompt": "Describe what photosynthesis does for a plant.",
+      "maxWords": 80,
+      "answer": {
+        "reference": "The plant uses light energy to turn carbon dioxide and water into sugar (glucose) for energy and growth, releasing oxygen.",
+        "rubric": [
+          {
+            "point": "Uses light energy",
+            "weight": 1
+          },
+          {
+            "point": "Makes sugar from carbon dioxide and water",
+            "weight": 1
+          },
+          {
+            "point": "Releases oxygen",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "The plant uses light energy to turn carbon dioxide and water into sugar (glucose) for energy and growth, releasing oxygen.",
+      "variants": []
+    },
+    {
+      "id": "ex-004",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 1,
+      "prompt": "Explain why ice floats on water.",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Ice is less dense than liquid water because its molecules form an open crystal structure, so it floats.",
+        "rubric": [
+          {
+            "point": "Says ice is less dense",
+            "weight": 1
+          },
+          {
+            "point": "Explains the open structure of ice",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Ice is less dense than liquid water because its molecules form an open crystal structure, so it floats.",
+      "variants": []
+    },
+    {
+      "id": "ex-005",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 2,
+      "prompt": "What causes the phases of the Moon?",
+      "maxWords": 80,
+      "answer": {
+        "reference": "We see different parts of the Moon's sunlit half as it orbits Earth; the Sun always lights half of it.",
+        "rubric": [
+          {
+            "point": "The Sun lights half the Moon",
+            "weight": 1
+          },
+          {
+            "point": "Our view of the lit half changes as it orbits",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "We see different parts of the Moon's sunlit half as it orbits Earth; the Sun always lights half of it.",
+      "variants": []
+    },
+    {
+      "id": "ex-006",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 3,
+      "prompt": "Why does a metal spoon feel colder than a wooden one at the same temperature?",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Metal conducts heat away from your hand much faster than wood, so it feels colder.",
+        "rubric": [
+          {
+            "point": "Mentions heat conduction",
+            "weight": 1
+          },
+          {
+            "point": "Says metal conducts better than wood",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Metal conducts heat away from your hand much faster than wood, so it feels colder.",
+      "variants": []
+    },
+    {
+      "id": "ex-007",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 1,
+      "prompt": "Explain what a food chain is, with an example.",
+      "maxWords": 80,
+      "answer": {
+        "reference": "A food chain shows who eats whom, passing energy from producers to consumers, e.g. grass → rabbit → fox.",
+        "rubric": [
+          {
+            "point": "Defines it as feeding / energy transfer",
+            "weight": 1
+          },
+          {
+            "point": "Gives a correct example",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "A food chain shows who eats whom, passing energy from producers to consumers, e.g. grass → rabbit → fox.",
+      "variants": []
+    },
+    {
+      "id": "ex-008",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 2,
+      "prompt": "Why do we see lightning before we hear thunder?",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Light travels much faster than sound, so the flash reaches us before the sound.",
+        "rubric": [
+          {
+            "point": "Light is faster than sound",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Light travels much faster than sound, so the flash reaches us before the sound.",
+      "variants": []
+    },
+    {
+      "id": "ex-009",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 3,
+      "prompt": "Describe the water cycle in a few sentences.",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Water evaporates, condenses into clouds, falls as precipitation, and collects in rivers, lakes and seas before evaporating again.",
+        "rubric": [
+          {
+            "point": "Evaporation",
+            "weight": 1
+          },
+          {
+            "point": "Condensation into clouds",
+            "weight": 1
+          },
+          {
+            "point": "Precipitation",
+            "weight": 1
+          },
+          {
+            "point": "Collection / return",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Water evaporates, condenses into clouds, falls as precipitation, and collects in rivers, lakes and seas before evaporating again.",
+      "variants": []
+    },
+    {
+      "id": "ex-010",
+      "lesson": "l1",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 1,
+      "prompt": "Why do objects fall at the same rate in a vacuum?",
+      "maxWords": 80,
+      "answer": {
+        "reference": "Without air resistance, gravity gives every object the same acceleration regardless of its mass.",
+        "rubric": [
+          {
+            "point": "No air resistance in a vacuum",
+            "weight": 1
+          },
+          {
+            "point": "Same acceleration whatever the mass",
+            "weight": 1
+          }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Without air resistance, gravity gives every object the same acceleration regardless of its mass.",
+      "variants": []
+    }
+  ],
+  "session": {
+    "exercisesPerCycle": 10,
+    "passScore": 0.7
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "frameSize": 64,
+  "groups": {
+    "torso": [
+      "torso"
+    ],
+    "head": [
+      "head",
+      "face"
+    ],
+    "desk": [
+      "desk"
+    ],
+    "front": [
+      "hands"
+    ],
+    "sleeves": [
+      "sleeves"
+    ],
+    "fx": [
+      "fx"
+    ]
+  },
+  "tags": {
+    "idle": {
+      "loop": true,
+      "durations": [
+        320,
+        220,
+        320,
+        260,
+        110,
+        260
+      ]
+    },
+    "raise_hand_in": {
+      "next": "raise_hand_hold",
+      "durations": [
+        90,
+        90,
+        140
+      ]
+    },
+    "raise_hand_hold": {
+      "loop": true,
+      "durations": [
+        260,
+        260
+      ]
+    },
+    "raise_hand_out": {
+      "durations": [
+        90,
+        90
+      ]
+    },
+    "studying": {
+      "loop": true,
+      "durations": [
+        700,
+        700,
+        700,
+        600,
+        120,
+        700,
+        700,
+        700
+      ]
+    },
+    "study_scratch": {
+      "durations": [
+        160,
+        260,
+        260,
+        260,
+        260,
+        260,
+        260,
+        260,
+        260,
+        180
+      ]
+    },
+    "study_twirl": {
+      "durations": [
+        140,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        160
+      ]
+    },
+    "study_page": {
+      "durations": [
+        160,
+        160,
+        180,
+        220
+      ]
+    },
+    "noted": {
+      "durations": [
+        220,
+        220,
+        220,
+        220,
+        200,
+        200,
+        200,
+        520
+      ]
+    },
+    "exam": {
+      "loop": true,
+      "durations": [
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        500,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        120,
+        450,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90
+      ]
+    },
+    "passed_in": {
+      "next": "passed",
+      "durations": [
+        120
+      ]
+    },
+    "passed": {
+      "loop": true,
+      "durations": [
+        300,
+        300,
+        300,
+        300
+      ]
+    },
+    "failed": {
+      "durations": [
+        250,
+        1400,
+        300,
+        700,
+        200,
+        160,
+        160,
+        160,
+        1000
+      ]
+    },
+    "doze_in": {
+      "next": "doze",
+      "durations": [
+        600,
+        700,
+        700,
+        500,
+        220,
+        800,
+        900
+      ]
+    },
+    "doze": {
+      "loop": true,
+      "durations": [
+        900,
+        900,
+        900,
+        900
+      ]
+    },
+    "wake": {
+      "durations": [
+        160,
+        160,
+        300,
+        500,
+        400
+      ]
+    },
+    "drowsy": {
+      "loop": true,
+      "durations": [
+        1100,
+        1100,
+        1100,
+        450,
+        1100,
+        1100,
+        700,
+        300
+      ]
+    },
+    "waiting": {
+      "loop": true,
+      "durations": [
+        130,
+        130,
+        130,
+        130,
+        130,
+        130,
+        400,
+        120,
+        130,
+        130,
+        130,
+        130,
+        130,
+        130,
+        160,
+        900,
+        300
+      ]
+    },
+    "moment_mug": {
+      "durations": [
+        220,
+        200,
+        160,
+        180,
+        700,
+        400,
+        200,
+        200,
+        220
+      ],
+      "hideDesk": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "moment_cat": {
+      "durations": [
+        220,
+        200,
+        260,
+        260,
+        260,
+        260,
+        260,
+        260,
+        400,
+        200,
+        220
+      ],
+      "hideDesk": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "boop": {
+      "durations": [
+        110,
+        110,
+        110,
+        140,
+        420,
+        200
+      ]
+    },
+    "idle_goofy": {
+      "loop": true,
+      "durations": [
+        320,
+        220,
+        320,
+        260,
+        110,
+        260
+      ]
+    },
+    "studying_goofy": {
+      "loop": true,
+      "durations": [
+        700,
+        700,
+        700,
+        600,
+        120,
+        700,
+        700,
+        700
+      ]
+    }
+  },
+  "drawOrder": [
+    "item:background",
+    "board",
+    "chalk",
+    "item:hairBack",
+    "torso",
+    "item:outfit",
+    "head",
+    "item:face",
+    "item:bangs",
+    "item:head",
+    "desk",
+    "item:deskDecor",
+    "item:deskAction",
+    "front",
+    "sleeves",
+    "fx"
+  ],
+  "anchors": [
+    "head",
+    "body"
+  ],
+  "spots": {
+    "deskDecor": {
+      "x": 8,
+      "y": 50
+    },
+    "deskAction": {
+      "x": 52,
+      "y": 50
+    }
+  },
+  "board": {
+    "area": {
+      "x": 16,
+      "y": 61,
+      "w": 35,
+      "h": 13
+    },
+    "chalk": {
+      "ink": "#fdf6e3",
+      "dim": "#6f8a7c"
+    }
+  },
+  "chalkFont": {
+    "h": 6,
+    "glyphs": {
+      "0": {
+        "x": 0,
+        "w": 4
+      },
+      "1": {
+        "x": 5,
+        "w": 4
+      },
+      "2": {
+        "x": 10,
+        "w": 4
+      },
+      "3": {
+        "x": 15,
+        "w": 4
+      },
+      "4": {
+        "x": 20,
+        "w": 4
+      },
+      "5": {
+        "x": 25,
+        "w": 4
+      },
+      "6": {
+        "x": 30,
+        "w": 4
+      },
+      "7": {
+        "x": 35,
+        "w": 4
+      },
+      "8": {
+        "x": 40,
+        "w": 4
+      },
+      "9": {
+        "x": 45,
+        "w": 4
+      },
+      "/": {
+        "x": 50,
+        "w": 4
+      },
+      "%": {
+        "x": 55,
+        "w": 4
+      },
+      "hourglass": {
+        "x": 60,
+        "w": 5
+      },
+      "mo": {
+        "x": 66,
+        "w": 11,
+        "h": 11
+      },
+      "yu": {
+        "x": 78,
+        "w": 9,
+        "h": 11
+      }
+    }
+  }
+}

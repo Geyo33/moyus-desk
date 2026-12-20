@@ -1,0 +1,50 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "8f0c2a6e-1b3d-4c55-9e1a-2f7b6d0c9a11",
+    "title": "Spanish A2: preterite vs imperfect",
+    "uiLanguage": "en",
+    "targetLanguage": "es",
+    "level": "A2",
+    "createdWith": "Claude",
+    "sources": ["User notes, chapter 3"]
+  },
+  "series": { "id": "spanish-a2-tenses", "part": 1, "of": 2 },
+  "lessons": [
+    { "id": "l1", "title": "When to use each tense", "summary": "Preterite for completed actions, imperfect for habits and descriptions." }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001", "lesson": "l1", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "Ayer yo ___ al cine.",
+      "choices": ["iba", "fui", "voy"],
+      "answer": { "correct": [1] },
+      "explanation": "'Ayer' marks a single completed action: preterite.",
+      "variants": [
+        {
+          "prompt": "El lunes pasado nosotros ___ a Madrid.",
+          "choices": ["íbamos", "vamos", "fuimos"],
+          "answer": { "correct": [2] },
+          "explanation": "'El lunes pasado' marks one completed trip: preterite."
+        }
+      ]
+    },
+    {
+      "id": "ex-002", "lesson": "l1", "type": "open", "grading": "llm", "difficulty": 3,
+      "prompt": "Translate: 'When I was a child, I lived in Lyon. One day, I met my best friend.'",
+      "maxWords": 40,
+      "answer": {
+        "reference": "Cuando era niño, vivía en Lyon. Un día, conocí a mi mejor amigo.",
+        "rubric": [
+          { "point": "Imperfect for the background (era, vivía)", "weight": 2 },
+          { "point": "Preterite for the one-off event (conocí)", "weight": 2 },
+          { "point": "Meaning preserved, minor spelling slips tolerated", "weight": 1 }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "Background description vs a single event."
+    }
+  ],
+  "session": { "exercisesPerCycle": 20, "passScore": 0.7 }
+}

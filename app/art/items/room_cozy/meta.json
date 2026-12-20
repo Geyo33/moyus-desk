@@ -1,0 +1,15 @@
+{
+  "slot": "background",
+  "board": {
+    "area": {
+      "x": 19,
+      "y": 58,
+      "w": 29,
+      "h": 13
+    },
+    "chalk": {
+      "ink": "#fdf6e3",
+      "dim": "#6f8a7c"
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "ball_cap": {
+    "slot": "head",
+    "image": "items/ball_cap.png",
+    "w": 39,
+    "h": 14,
+    "pivot": {
+      "x": 25,
+      "y": 6
+    }
+  },
+  "beanie": {
+    "slot": "head",
+    "image": "items/beanie.png",
+    "w": 31,
+    "h": 19,
+    "pivot": {
+      "x": 14,
+      "y": 11
+    }
+  },
+  "blush_stickers": {
+    "slot": "face",
+    "image": "items/blush_stickers.png",
+    "w": 22,
+    "h": 22,
+    "pivot": {
+      "x": 11,
+      "y": 0
+    }
+  },
+  "book_stack": {
+    "slot": "deskDecor",
+    "image": "items/book_stack.png",
+    "w": 14,
+    "h": 14,
+    "pivot": {
+      "x": 6,
+      "y": 13
+    }
+  },
+  "desk_lamp": {
+    "slot": "deskDecor",
+    "image": "items/desk_lamp.png",
+    "w": 13,
+    "h": 32,
+    "pivot": {
+      "x": 5,
+      "y": 31
+    }
+  },
+  "grad_cap": {
+    "slot": "head",
+    "image": "items/grad_cap.png",
+    "w": 36,
+    "h": 14,
+    "pivot": {
+      "x": 17,
+      "y": 7
+    }
+  },
+  "hair_bob": {
+    "slot": "hair",
+    "image": "items/hair_bob.png",
+    "w": 32,
+    "h": 26,
+    "pivot": {
+      "x": 14,
+      "y": 3
+    },
+    "underHat": {
+      "main": {
+        "image": "items/hair_bob.hat_main.png",
+        "w": 32,
+        "h": 23,
+        "pivot": {
+          "x": 14,
+          "y": 0
+        }
+      }
+    }
+  },
+  "hair_crop": {
+    "slot": "hair",
+    "image": "items/hair_crop.png",
+    "w": 31,
+    "h": 15,
+    "pivot": {
+      "x": 14,
+      "y": 4
+    },
+    "underHat": {
+      "main": {
+        "image": "items/hair_crop.hat_main.png",
+        "w": 31,
+        "h": 11,
+        "pivot": {
+          "x": 14,
+          "y": 0
+        }
+      }
+    }
+  },
+  "hair_fluffy": {
+    "slot": "hair",
+    "image": "items/hair_fluffy.png",
+    "w": 34,
+    "h": 22,
+    "pivot": {
+      "x": 15,
+      "y": 8
+    },
+    "underHat": {
+      "main": {
+        "image": "items/hair_fluffy.hat_main.png",
+        "w": 33,
+        "h": 14,
+        "pivot": {
+          "x": 15,
+          "y": 0
+        }
+      }
+    }
+  },
+  "hair_ponytail": {
+    "slot": "hair",
+    "image": "items/hair_ponytail.png",
+    "w": 33,
+    "h": 24,
+    "pivot": {
+      "x": 15,
+      "y": 3
+    },
+    "back": {
+      "image": "items/hair_ponytail.back.png",
+      "w": 21,
+      "h": 38,
+      "pivot": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "underHat": {
+      "main": {
+        "image": "items/hair_ponytail.hat_main.png",
+        "w": 33,
+        "h": 21,
+        "pivot": {
+          "x": 15,
+          "y": 0
+        }
+      },
+      "back": {
+        "image": "items/hair_ponytail.hat_back.png",
+        "w": 21,
+        "h": 38,
+        "pivot": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  },
+  "headphones": {
+    "slot": "head",
+    "image": "items/headphones.png",
+    "w": 33,
+    "h": 22,
+    "pivot": {
+      "x": 15,
+      "y": 3
+    },
+    "keepsHair": true
+  },
+  "ms_days_7": {
+    "slot": "deskDecor",
+    "image": "items/ms_days_7.png",
+    "w": 13,
+    "h": 20,
+    "pivot": {
+      "x": 6,
+      "y": 19
+    }
+  },
+  "ms_passed_10": {
+    "slot": "deskAction",
+    "image": "items/ms_passed_10.png",
+    "w": 10,
+    "h": 10,
+    "pivot": {
+      "x": 6,
+      "y": 9
+    },
+    "frames": [
+      700,
+      600,
+      700,
+      400
+    ],
+    "moment": "moment_cat"
+  },
+  "ms_passed_25": {
+    "slot": "background",
+    "image": "items/ms_passed_25.png",
+    "w": 192,
+    "h": 108,
+    "pivot": {
+      "x": 0,
+      "y": 0
+    },
+    "board": {
+      "image": "items/ms_passed_25.board.png",
+      "w": 192,
+      "h": 108,
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "area": {
+        "x": 12,
+        "y": 57,
+        "w": 44,
+        "h": 13
+      },
+      "chalk": {
+        "ink": "#fdf6e3",
+        "dim": "#6f8a7c"
+      }
+    }
+  },
+  "ms_passed_5": {
+    "slot": "outfit",
+    "image": "items/ms_passed_5.png",
+    "w": 14,
+    "h": 18,
+    "pivot": {
+      "x": 7,
+      "y": 0
+    },
+    "sleeves": [
+      "#4f7cd6",
+      "#3a4a8a",
+      "#26305e"
+    ]
+  },
+  "ms_perfect": {
+    "slot": "face",
+    "image": "items/ms_perfect.png",
+    "w": 27,
+    "h": 20,
+    "pivot": {
+      "x": 12,
+      "y": 0
+    }
+  },
+  "mug": {
+    "slot": "deskAction",
+    "image": "items/mug.png",
+    "w": 8,
+    "h": 14,
+    "pivot": {
+      "x": 4,
+      "y": 13
+    },
+    "frames": [
+      375,
+      375,
+      375,
+      375
+    ],
+    "moment": "moment_mug"
+  },
+  "pencil_cup": {
+    "slot": "deskDecor",
+    "image": "items/pencil_cup.png",
+    "w": 11,
+    "h": 18,
+    "pivot": {
+      "x": 4,
+      "y": 17
+    }
+  },
+  "room_cozy": {
+    "slot": "background",
+    "image": "items/room_cozy.png",
+    "w": 192,
+    "h": 108,
+    "pivot": {
+      "x": 0,
+      "y": 0
+    },
+    "board": {
+      "image": "items/room_cozy.board.png",
+      "w": 192,
+      "h": 108,
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "area": {
+        "x": 19,
+        "y": 58,
+        "w": 29,
+        "h": 13
+      },
+      "chalk": {
+        "ink": "#fdf6e3",
+        "dim": "#6f8a7c"
+      }
+    }
+  },
+  "room_worn": {
+    "slot": "background",
+    "image": "items/room_worn.png",
+    "w": 192,
+    "h": 108,
+    "pivot": {
+      "x": 0,
+      "y": 0
+    },
+    "board": {
+      "image": "items/room_worn.board.png",
+      "w": 192,
+      "h": 108,
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "area": {
+        "x": 16,
+        "y": 59,
+        "w": 35,
+        "h": 13
+      },
+      "chalk": {
+        "ink": "#fdf6e3",
+        "dim": "#6f8a7c"
+      }
+    }
+  },
+  "round_glasses": {
+    "slot": "face",
+    "image": "items/round_glasses.png",
+    "w": 26,
+    "h": 19,
+    "pivot": {
+      "x": 12,
+      "y": 0
+    }
+  },
+  "square_glasses": {
+    "slot": "face",
+    "image": "items/square_glasses.png",
+    "w": 26,
+    "h": 19,
+    "pivot": {
+      "x": 12,
+      "y": 0
+    }
+  },
+  "sweater": {
+    "slot": "outfit",
+    "image": "items/sweater.png",
+    "w": 14,
+    "h": 18,
+    "pivot": {
+      "x": 7,
+      "y": 0
+    },
+    "sleeves": [
+      "#e0566a",
+      "#a8344f",
+      "#553326"
+    ]
+  },
+  "tshirt": {
+    "slot": "outfit",
+    "image": "items/tshirt.png",
+    "w": 14,
+    "h": 18,
+    "pivot": {
+      "x": 7,
+      "y": 0
+    },
+    "sleeves": [
+      "#6cbf74",
+      "#6cbf74",
+      "#4aa8a6"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+name: Something doesn't work
+description: Tell me what went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping! This page is public: **please don't paste API keys, or answers you want to keep private.**
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did Moyu do? A picture helps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: Moyu's version
+      description: In Settings, beside "Source code", or in the installer's file name.
+      placeholder: 0.2.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11
+  - type: textarea
+    id: log
+    attributes:
+      label: Error log
+      description: |
+        Only if Moyu closed by itself or showed an error. Press Windows + R, paste `%APPDATA%\dev.moyusdesk.desk` and press Enter. If there is a `crash.log`, paste its last lines here. It holds times, the app's version and places in its code, never your topics or answers.
+      render: text

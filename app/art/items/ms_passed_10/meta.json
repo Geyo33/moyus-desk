@@ -1,0 +1,10 @@
+{
+  "slot": "deskAction",
+  "loop": [
+    700,
+    600,
+    700,
+    400
+  ],
+  "moment": "moment_cat"
+}

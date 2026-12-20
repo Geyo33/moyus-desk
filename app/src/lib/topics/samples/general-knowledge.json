@@ -1,0 +1,383 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "62187f77-ad61-4717-a647-a3ffcf04e56c",
+    "title": "General knowledge: Earth, science and history",
+    "description": "A short tour of Earth's geography, basic chemistry and a few landmarks of history.",
+    "level": "Beginner",
+    "uiLanguage": "en",
+    "targetLanguage": null,
+    "tags": [
+      "general knowledge",
+      "geography",
+      "science",
+      "history"
+    ],
+    "createdWith": "Claude",
+    "sources": [
+      "general knowledge"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "Earth's geography",
+      "summary": "Asia is the largest continent and Australia the smallest. Water covers about 71% of Earth's surface; the Pacific is the largest ocean, then the Atlantic, the Indian, the Southern and the Arctic. Mount Everest (8,849 m) is the highest mountain above sea level. The largest desert is Antarctica: a desert is defined by how little rain or snow falls, not by heat. Earth takes about 365 days to go around the Sun."
+    },
+    {
+      "id": "l2",
+      "title": "Landmarks of history",
+      "summary": "The Great Pyramid of Giza was built around 2560 BC, Rome was founded, by tradition, in 753 BC, and the Western Roman Empire fell in 476 AD. Later landmarks include Gutenberg's printing press, Columbus's 1492 voyage, the French Revolution and the First World War."
+    },
+    {
+      "id": "l3",
+      "title": "Science basics",
+      "summary": "Plants take in carbon dioxide for photosynthesis, and nitrogen makes up most of the air. Water boils at 100 °C and freezes at 32 °F at sea level. Each element has a symbol, often from its Latin name, such as Au for gold."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which is the largest continent?",
+      "choices": [
+        "Africa",
+        "North America",
+        "Asia",
+        "Europe"
+      ],
+      "answer": {
+        "correct": [
+          2
+        ]
+      },
+      "explanation": "Asia covers about 44 million km², almost a third of all land.",
+      "variants": [
+        {
+          "prompt": "Which continent has the smallest land area?",
+          "choices": [
+            "Europe",
+            "Australia",
+            "Antarctica",
+            "South America"
+          ],
+          "answer": {
+            "correct": [
+              1
+            ]
+          },
+          "explanation": "Australia, at about 8.6 million km², is the smallest continent; Europe comes next."
+        }
+      ]
+    },
+    {
+      "id": "ex-002",
+      "lesson": "l1",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Mount Everest is the highest mountain above sea level.",
+      "answer": {
+        "value": true
+      },
+      "explanation": "Everest rises 8,849 m above sea level, on the border of Nepal and China.",
+      "variants": [
+        {
+          "prompt": "The Sahara is the largest desert on Earth.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "A desert is a place with very little rain or snow. Antarctica is the largest desert; the Sahara is the largest hot desert."
+        }
+      ]
+    },
+    {
+      "id": "ex-003",
+      "lesson": "l1",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "About what percentage of Earth's surface is covered by water?",
+      "answer": {
+        "value": 71,
+        "tolerance": 3,
+        "unit": "%"
+      },
+      "explanation": "About 71% of the surface is water, almost all of it in the oceans.",
+      "variants": [
+        {
+          "prompt": "How many days does Earth take to go once around the Sun? Round to the whole day.",
+          "answer": {
+            "value": 365,
+            "tolerance": 1,
+            "unit": "days"
+          },
+          "explanation": "One orbit takes about 365.25 days, which is why a leap day is added every four years."
+        }
+      ]
+    },
+    {
+      "id": "ex-004",
+      "lesson": "l3",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Match each element with its chemical symbol.",
+      "answer": {
+        "pairs": [
+          [
+            "Gold",
+            "Au"
+          ],
+          [
+            "Iron",
+            "Fe"
+          ],
+          [
+            "Sodium",
+            "Na"
+          ],
+          [
+            "Silver",
+            "Ag"
+          ]
+        ]
+      },
+      "explanation": "These symbols come from Latin names: aurum, ferrum, natrium and argentum.",
+      "variants": [
+        {
+          "prompt": "Match each element with its chemical symbol.",
+          "answer": {
+            "pairs": [
+              [
+                "Potassium",
+                "K"
+              ],
+              [
+                "Lead",
+                "Pb"
+              ],
+              [
+                "Copper",
+                "Cu"
+              ],
+              [
+                "Tin",
+                "Sn"
+              ]
+            ]
+          },
+          "explanation": "These symbols come from Latin names: kalium, plumbum, cuprum and stannum."
+        }
+      ]
+    },
+    {
+      "id": "ex-005",
+      "lesson": "l2",
+      "type": "ordering",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Put these events in order, earliest at the top.",
+      "answer": {
+        "order": [
+          "Building of the Great Pyramid of Giza",
+          "Founding of Rome",
+          "Fall of the Western Roman Empire",
+          "Moon landing of Apollo 11"
+        ]
+      },
+      "explanation": "About 2560 BC, 753 BC (by tradition), 476 AD and 1969.",
+      "variants": [
+        {
+          "prompt": "Put these events in order, earliest at the top.",
+          "answer": {
+            "order": [
+              "Gutenberg's printing press",
+              "Columbus reaches the Americas",
+              "Start of the French Revolution",
+              "Start of the First World War"
+            ]
+          },
+          "explanation": "Around 1440, 1492, 1789 and 1914."
+        }
+      ]
+    },
+    {
+      "id": "ex-006",
+      "lesson": "l3",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which gas do plants take in from the air for photosynthesis?",
+      "choices": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer": {
+        "correct": [
+          1
+        ]
+      },
+      "explanation": "Plants use carbon dioxide and water, with light, to make sugar, and release oxygen.",
+      "variants": [
+        {
+          "prompt": "Which gas makes up most of Earth's atmosphere?",
+          "choices": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Argon"
+          ],
+          "answer": {
+            "correct": [
+              2
+            ]
+          },
+          "explanation": "The air is about 78% nitrogen and 21% oxygen."
+        }
+      ]
+    },
+    {
+      "id": "ex-007",
+      "lesson": "l3",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "At what temperature does pure water boil at sea level, in degrees Celsius?",
+      "answer": {
+        "value": 100,
+        "tolerance": 0,
+        "unit": "°C"
+      },
+      "explanation": "The Celsius scale was built on water: 0 °C for freezing and 100 °C for boiling at sea level.",
+      "variants": [
+        {
+          "prompt": "At what temperature does pure water freeze at sea level, in degrees Fahrenheit?",
+          "answer": {
+            "value": 32,
+            "tolerance": 0,
+            "unit": "°F"
+          },
+          "explanation": "On the Fahrenheit scale water freezes at 32 °F and boils at 212 °F."
+        }
+      ]
+    },
+    {
+      "id": "ex-008",
+      "lesson": "l2",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "The Great Wall of China is easy to see from the Moon with the naked eye.",
+      "answer": {
+        "value": false
+      },
+      "explanation": "The wall is long but only a few metres wide; from the Moon no man-made structure can be seen with the naked eye.",
+      "variants": [
+        {
+          "prompt": "Cleopatra lived closer in time to the first Moon landing than to the building of the Great Pyramid of Giza.",
+          "answer": {
+            "value": true
+          },
+          "explanation": "Cleopatra died in 30 BC: about 2,500 years after the Great Pyramid and about 2,000 years before 1969."
+        }
+      ]
+    },
+    {
+      "id": "ex-009",
+      "lesson": "l3",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Match each idea with the scientist best known for it.",
+      "answer": {
+        "pairs": [
+          [
+            "Theory of relativity",
+            "Albert Einstein"
+          ],
+          [
+            "Laws of motion and universal gravitation",
+            "Isaac Newton"
+          ],
+          [
+            "Evolution by natural selection",
+            "Charles Darwin"
+          ],
+          [
+            "Research on radioactivity, with two Nobel Prizes",
+            "Marie Curie"
+          ]
+        ]
+      },
+      "explanation": "Einstein published relativity in 1905 and 1915, Newton his laws in 1687, Darwin his theory in 1859, and Curie won Nobel Prizes in physics (1903) and chemistry (1911).",
+      "variants": [
+        {
+          "prompt": "Match each idea with the scientist best known for it.",
+          "answer": {
+            "pairs": [
+              [
+                "Germ theory and the first rabies vaccine",
+                "Louis Pasteur"
+              ],
+              [
+                "Periodic table of the elements",
+                "Dmitri Mendeleev"
+              ],
+              [
+                "Model with Earth going around the Sun",
+                "Nicolaus Copernicus"
+              ],
+              [
+                "Discovery of penicillin",
+                "Alexander Fleming"
+              ]
+            ]
+          },
+          "explanation": "Pasteur's rabies vaccine came in 1885, Mendeleev's table in 1869, Copernicus's model in 1543 and Fleming's penicillin in 1928."
+        }
+      ]
+    },
+    {
+      "id": "ex-010",
+      "lesson": "l1",
+      "type": "ordering",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Order these oceans from largest (top) to smallest.",
+      "answer": {
+        "order": [
+          "Pacific Ocean",
+          "Atlantic Ocean",
+          "Indian Ocean",
+          "Arctic Ocean"
+        ]
+      },
+      "explanation": "The Pacific is larger than all the land on Earth together; the Arctic is the smallest ocean.",
+      "variants": [
+        {
+          "prompt": "Order these mountains from highest (top) to lowest.",
+          "answer": {
+            "order": [
+              "Mount Everest",
+              "K2",
+              "Kilimanjaro",
+              "Mont Blanc"
+            ]
+          },
+          "explanation": "Everest is 8,849 m, K2 8,611 m, Kilimanjaro 5,895 m and Mont Blanc about 4,806 m."
+        }
+      ]
+    }
+  ],
+  "session": {
+    "exercisesPerCycle": 10,
+    "passScore": 0.7
+  }
+}

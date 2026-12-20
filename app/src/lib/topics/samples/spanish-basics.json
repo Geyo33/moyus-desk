@@ -1,0 +1,160 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "1f15de8b-b253-489c-a764-9b8a04e853a8",
+    "title": "Spanish for beginners: first words",
+    "description": "Greetings, ser and estar, numbers, days and a few everyday words.",
+    "level": "A1",
+    "uiLanguage": "en",
+    "targetLanguage": "es",
+    "tags": ["Spanish", "A1", "vocabulary", "ser and estar"],
+    "createdWith": "Claude",
+    "sources": ["general knowledge"]
+  },
+  "lessons": [
+    { "id": "l1", "title": "Greetings and introductions", "summary": "Buenos días, buenas tardes and buenas noches greet people through the day. ¿Cómo te llamas? asks a name; ¿Cuántos años tienes? asks an age, answered with tener (tengo veinte años)." },
+    { "id": "l2", "title": "Ser and estar", "summary": "Both mean 'to be'. Ser is for identity, origin, jobs and what something is (es la capital, soy de Chile, es médica). Estar is for location and passing states (están en casa, estoy cansado)." },
+    { "id": "l3", "title": "Numbers, days and months", "summary": "Numbers such as doce (12) and quince (15) are written as one word. The week runs lunes, martes, miércoles, jueves, viernes, sábado, domingo; the year starts enero, febrero, marzo, abril. Days and months take no capital letter." },
+    { "id": "l4", "title": "Everyday words and false friends", "summary": "Mañana means tomorrow (and also morning), and año means year: the ñ matters. Some words look English but aren't: la biblioteca is the library and embarazada means pregnant." }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001", "lesson": "l1", "type": "short_text", "grading": "auto", "difficulty": 1,
+      "prompt": "How do you say 'good morning' in Spanish?",
+      "answer": { "accepted": ["buenos días"], "caseSensitive": false, "accents": true },
+      "explanation": "Buenos días is used until about midday; note the accent on días.",
+      "variants": [
+        {
+          "prompt": "How do you say 'good night' in Spanish?",
+          "answer": { "accepted": ["buenas noches"], "caseSensitive": false, "accents": true },
+          "explanation": "Buenas noches is said in the evening and when going to bed."
+        }
+      ]
+    },
+    {
+      "id": "ex-002", "lesson": "l1", "type": "cloze", "grading": "auto", "difficulty": 1,
+      "prompt": "— ¿Cómo te ___? — Me llamo Ana.",
+      "answer": { "blanks": [["llamas"]], "accents": true },
+      "explanation": "¿Cómo te llamas? literally means 'How do you call yourself?'.",
+      "variants": [
+        {
+          "prompt": "— ¿Cuántos años ___ tú? — Tengo veinte años.",
+          "answer": { "blanks": [["tienes"]], "accents": true },
+          "explanation": "Age uses tener: tú tienes, yo tengo."
+        }
+      ]
+    },
+    {
+      "id": "ex-003", "lesson": "l2", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "Which verb completes the sentence? 'Madrid ___ la capital de España.'",
+      "choices": ["está", "es", "son", "están"],
+      "answer": { "correct": [1] },
+      "explanation": "Being the capital is what Madrid is (identity): ser, third person singular, es.",
+      "variants": [
+        {
+          "prompt": "Which verb completes the sentence? 'Mis padres ___ en casa ahora.'",
+          "choices": ["son", "es", "están", "está"],
+          "answer": { "correct": [2] },
+          "explanation": "Location uses estar; mis padres is plural, so están."
+        }
+      ]
+    },
+    {
+      "id": "ex-004", "lesson": "l2", "type": "cloze", "grading": "auto", "difficulty": 2,
+      "prompt": "Complete with ser or estar: Hoy yo ___ muy cansado.",
+      "answer": { "blanks": [["estoy"]], "accents": true },
+      "explanation": "Being tired is a passing state: estar, yo estoy.",
+      "variants": [
+        {
+          "prompt": "Complete with ser or estar: Nosotros ___ estudiantes de medicina.",
+          "answer": { "blanks": [["somos"]], "accents": true },
+          "explanation": "What you are (a student) uses ser: nosotros somos."
+        }
+      ]
+    },
+    {
+      "id": "ex-005", "lesson": "l3", "type": "short_text", "grading": "auto", "difficulty": 2,
+      "prompt": "Write the number 15 in Spanish, in letters.",
+      "answer": { "accepted": ["quince"], "caseSensitive": false, "accents": true },
+      "explanation": "11 to 15 have their own words: once, doce, trece, catorce, quince.",
+      "variants": [
+        {
+          "prompt": "Write the number 12 in Spanish, in letters.",
+          "answer": { "accepted": ["doce"], "caseSensitive": false, "accents": true },
+          "explanation": "12 is doce, like 'dozen'."
+        }
+      ]
+    },
+    {
+      "id": "ex-006", "lesson": "l3", "type": "mcq", "grading": "auto", "difficulty": 1,
+      "prompt": "Which day comes right after martes?",
+      "choices": ["lunes", "jueves", "miércoles", "viernes"],
+      "answer": { "correct": [2] },
+      "explanation": "Lunes, martes, miércoles: Monday, Tuesday, Wednesday.",
+      "variants": [
+        {
+          "prompt": "Which day comes right before domingo?",
+          "choices": ["sábado", "viernes", "lunes", "jueves"],
+          "answer": { "correct": [0] },
+          "explanation": "Sábado (Saturday) comes before domingo (Sunday)."
+        }
+      ]
+    },
+    {
+      "id": "ex-007", "lesson": "l3", "type": "cloze", "grading": "auto", "difficulty": 2,
+      "prompt": "Hoy es jueves, y mañana es ___.",
+      "answer": { "blanks": [["viernes"]], "accents": true },
+      "explanation": "The day after jueves (Thursday) is viernes (Friday).",
+      "variants": [
+        {
+          "prompt": "Enero, febrero, ___, abril.",
+          "answer": { "blanks": [["marzo"]], "accents": true },
+          "explanation": "The third month is marzo (March)."
+        }
+      ]
+    },
+    {
+      "id": "ex-008", "lesson": "l4", "type": "short_text", "grading": "auto", "difficulty": 2,
+      "prompt": "What is the Spanish word for 'tomorrow'?",
+      "answer": { "accepted": ["mañana"], "caseSensitive": false, "accents": true },
+      "explanation": "Mañana means tomorrow; la mañana also means the morning.",
+      "variants": [
+        {
+          "prompt": "What is the Spanish word for 'year'?",
+          "answer": { "accepted": ["año", "el año"], "caseSensitive": false, "accents": true },
+          "explanation": "Año needs its ñ: without it the word means something else entirely."
+        }
+      ]
+    },
+    {
+      "id": "ex-009", "lesson": "l4", "type": "mcq", "grading": "auto", "difficulty": 3,
+      "prompt": "What does 'la biblioteca' mean?",
+      "choices": ["the bookshop", "the library", "the Bible", "the office"],
+      "answer": { "correct": [1] },
+      "explanation": "La biblioteca is the library; a bookshop is una librería.",
+      "variants": [
+        {
+          "prompt": "What does 'embarazada' mean?",
+          "choices": ["embarrassed", "pregnant", "angry", "tired"],
+          "answer": { "correct": [1] },
+          "explanation": "Embarazada means pregnant; embarrassed is avergonzado or avergonzada."
+        }
+      ]
+    },
+    {
+      "id": "ex-010", "lesson": "l2", "type": "cloze", "grading": "auto", "difficulty": 3,
+      "prompt": "Complete with ser or estar: Mi hermana ___ médica y ahora ___ en el hospital.",
+      "answer": { "blanks": [["es"], ["está"]], "accents": true },
+      "explanation": "Her job uses ser (es médica); where she is uses estar (está en el hospital).",
+      "variants": [
+        {
+          "prompt": "Complete with ser or estar: Yo ___ de Chile, pero ahora ___ en Madrid.",
+          "answer": { "blanks": [["soy"], ["estoy"]], "accents": true },
+          "explanation": "Origin uses ser (soy de Chile); location uses estar (estoy en Madrid)."
+        }
+      ]
+    }
+  ],
+  "session": { "exercisesPerCycle": 10, "passScore": 0.7 }
+}

@@ -1,0 +1,357 @@
+{
+  "format": "moyus-desk/topic",
+  "version": 1,
+  "meta": {
+    "id": "fd546796-6e52-44c8-9fed-833bd67e2ad1",
+    "title": "The Solar System 3: moons, dwarf planets and comets",
+    "description": "The best-known moons of other planets, Pluto and the other dwarf planets, asteroids and comets.",
+    "level": "Beginner",
+    "uiLanguage": "en",
+    "targetLanguage": null,
+    "tags": [
+      "astronomy",
+      "solar system",
+      "science"
+    ],
+    "createdWith": "Claude",
+    "sources": [
+      "general knowledge"
+    ]
+  },
+  "series": {
+    "id": "10f89119-1430-40a0-ba73-5c32aac66497",
+    "part": 3,
+    "of": 3
+  },
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "Moons of other planets",
+      "summary": "Mars has two small moons, Phobos and Deimos. Jupiter’s Ganymede is the largest moon in the Solar System, wider than the planet Mercury; Io, also Jupiter’s, has active volcanoes, and Europa may hide an ocean under its ice. Saturn’s Titan has a thick, hazy atmosphere, and Triton orbits Neptune."
+    },
+    {
+      "id": "l2",
+      "title": "Small worlds",
+      "summary": "Pluto has been a dwarf planet since 2006; Ceres, the largest object in the asteroid belt between Mars and Jupiter, is one too. Comets are balls of ice and dust whose tails point away from the Sun. Halley’s Comet returns about every 76 years, next in 2061. A meteor (shooting star) is a small rock burning up in the air; one that reaches the ground is a meteorite."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001",
+      "lesson": "l1",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "How many moons does Mars have?",
+      "answer": {
+        "value": 2,
+        "tolerance": 0,
+        "unit": null
+      },
+      "explanation": "Two small, lumpy moons: Phobos and Deimos.",
+      "variants": [
+        {
+          "prompt": "In what year was Pluto reclassified as a dwarf planet?",
+          "answer": {
+            "value": 2006,
+            "tolerance": 0,
+            "unit": null
+          },
+          "explanation": "The International Astronomical Union changed its definition of a planet in 2006."
+        }
+      ]
+    },
+    {
+      "id": "ex-002",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which is the largest moon in the Solar System?",
+      "choices": [
+        "Titan",
+        "Ganymede",
+        "Europa",
+        "Earth’s Moon"
+      ],
+      "answer": {
+        "correct": [
+          1
+        ]
+      },
+      "explanation": "Ganymede, a moon of Jupiter, is about 5,270 km wide: larger than Mercury.",
+      "variants": [
+        {
+          "prompt": "Which moon has a thick atmosphere?",
+          "choices": [
+            "Titan",
+            "Io",
+            "Phobos",
+            "Europa"
+          ],
+          "answer": {
+            "correct": [
+              0
+            ]
+          },
+          "explanation": "Titan, Saturn’s largest moon, has a thick nitrogen atmosphere with an orange haze."
+        }
+      ]
+    },
+    {
+      "id": "ex-003",
+      "lesson": "l1",
+      "type": "short_text",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Which planet does Titan orbit?",
+      "answer": {
+        "accepted": [
+          "Saturn"
+        ],
+        "caseSensitive": false,
+        "accents": false
+      },
+      "explanation": "Titan is Saturn’s largest moon.",
+      "variants": [
+        {
+          "prompt": "Which planet does Ganymede orbit?",
+          "answer": {
+            "accepted": [
+              "Jupiter"
+            ],
+            "caseSensitive": false,
+            "accents": false
+          },
+          "explanation": "Ganymede is Jupiter’s largest moon."
+        }
+      ]
+    },
+    {
+      "id": "ex-004",
+      "lesson": "l1",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Match each moon with what it is known for.",
+      "answer": {
+        "pairs": [
+          [
+            "Io",
+            "Active volcanoes"
+          ],
+          [
+            "Europa",
+            "An ocean under its ice"
+          ],
+          [
+            "Titan",
+            "A thick, hazy atmosphere"
+          ],
+          [
+            "Ganymede",
+            "Largest moon of all"
+          ]
+        ]
+      },
+      "explanation": "Io’s volcanoes are driven by Jupiter’s strong pull, which squeezes and heats the moon.",
+      "variants": [
+        {
+          "prompt": "Match each moon with the planet it orbits.",
+          "answer": {
+            "pairs": [
+              [
+                "Phobos",
+                "Mars"
+              ],
+              [
+                "Titan",
+                "Saturn"
+              ],
+              [
+                "Io",
+                "Jupiter"
+              ],
+              [
+                "Triton",
+                "Neptune"
+              ]
+            ]
+          },
+          "explanation": "Triton is unusual: it orbits Neptune backwards and may be a captured dwarf planet."
+        }
+      ]
+    },
+    {
+      "id": "ex-005",
+      "lesson": "l2",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Where is the main asteroid belt?",
+      "choices": [
+        "Between Earth and Mars",
+        "Between Mars and Jupiter",
+        "Beyond Neptune",
+        "Between Venus and Earth"
+      ],
+      "answer": {
+        "correct": [
+          1
+        ]
+      },
+      "explanation": "Most known asteroids orbit between Mars and Jupiter.",
+      "variants": [
+        {
+          "prompt": "Which of these are dwarf planets?",
+          "choices": [
+            "Pluto",
+            "Ganymede",
+            "Ceres",
+            "Mercury"
+          ],
+          "answer": {
+            "correct": [
+              0,
+              2
+            ]
+          },
+          "explanation": "Pluto and Ceres are dwarf planets. Ganymede is a moon and Mercury a planet."
+        }
+      ]
+    },
+    {
+      "id": "ex-006",
+      "lesson": "l2",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Pluto is still classed as a planet.",
+      "answer": {
+        "value": false
+      },
+      "explanation": "Since 2006 Pluto has been a dwarf planet: it hasn’t cleared other objects from its orbit.",
+      "variants": [
+        {
+          "prompt": "Ganymede is wider than the planet Mercury.",
+          "answer": {
+            "value": true
+          },
+          "explanation": "Ganymede is about 5,270 km wide and Mercury about 4,880 km, though Mercury is much heavier."
+        }
+      ]
+    },
+    {
+      "id": "ex-007",
+      "lesson": "l2",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "A comet’s tail always points ___ from the Sun, pushed by sunlight and the solar wind.",
+      "answer": {
+        "blanks": [
+          [
+            "away"
+          ]
+        ],
+        "accents": false
+      },
+      "explanation": "That is why a comet moving away from the Sun travels tail first.",
+      "variants": [
+        {
+          "prompt": "A space rock that survives its fall through the air and lands on Earth is called a ___.",
+          "answer": {
+            "blanks": [
+              [
+                "meteorite"
+              ]
+            ],
+            "accents": false
+          },
+          "explanation": "In space it is a meteoroid, the streak of light is a meteor, and what lands is a meteorite."
+        }
+      ]
+    },
+    {
+      "id": "ex-008",
+      "lesson": "l2",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Halley’s Comet comes back about every how many years?",
+      "answer": {
+        "value": 76,
+        "tolerance": 2,
+        "unit": "years"
+      },
+      "explanation": "Halley’s Comet returns every 75 to 79 years; it was last seen in 1986.",
+      "variants": [
+        {
+          "prompt": "In what year is Halley’s Comet next expected to pass close to the Sun?",
+          "answer": {
+            "value": 2061,
+            "tolerance": 0,
+            "unit": null
+          },
+          "explanation": "Its next closest pass to the Sun is expected in mid-2061."
+        }
+      ]
+    },
+    {
+      "id": "ex-009",
+      "lesson": "l2",
+      "type": "ordering",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Order these from closest to the Sun (top) to farthest.",
+      "answer": {
+        "order": [
+          "Mars",
+          "The asteroid belt",
+          "Jupiter",
+          "Pluto"
+        ]
+      },
+      "explanation": "The asteroid belt lies between Mars and Jupiter; Pluto orbits far beyond Neptune.",
+      "variants": [
+        {
+          "prompt": "Order these moons by size, largest at the top.",
+          "answer": {
+            "order": [
+              "Ganymede",
+              "Titan",
+              "Io",
+              "Earth’s Moon"
+            ]
+          },
+          "explanation": "Ganymede is about 5,270 km wide, Titan 5,150 km, Io 3,640 km and our Moon 3,470 km."
+        }
+      ]
+    },
+    {
+      "id": "ex-010",
+      "lesson": "l2",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Comets are made mostly of ice and dust.",
+      "answer": {
+        "value": true
+      },
+      "explanation": "Comets are often called dirty snowballs; near the Sun their ice turns to gas and forms the tail.",
+      "variants": [
+        {
+          "prompt": "A shooting star is a star falling to Earth.",
+          "answer": {
+            "value": false
+          },
+          "explanation": "A shooting star is a meteor: a small piece of rock or dust burning up high in the air."
+        }
+      ]
+    }
+  ],
+  "session": {
+    "exercisesPerCycle": 10,
+    "passScore": 0.7
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "format": "desktop-student/topic",
+  "version": 1,
+  "meta": {
+    "title": "Practical Chinese Conversation (B1)",
+    "description": "Everyday spoken Chinese for requests, eating out, shopping, getting around, plans, phone calls, opinions and complaints.",
+    "level": "B1",
+    "uiLanguage": "en",
+    "targetLanguage": "zh",
+    "tags": ["Chinese", "conversation", "B1", "everyday situations"],
+    "createdWith": "Claude Opus 5.5",
+    "sources": ["general knowledge"]
+  },
+  "lessons": [
+    { "id": "l1", "title": "Polite requests and courtesy", "summary": "How to start a question politely, make requests with 能不能 or 麻烦, and use the set phrases Chinese speakers use to thank, apologise, take leave and respond to compliments." },
+    { "id": "l2", "title": "Eating out and shopping", "summary": "How to order and pay in a restaurant, ask for leftovers to be packed, ask prices, bargain and understand discounts such as 打八折. It also covers the measure words used with everyday objects." },
+    { "id": "l3", "title": "Getting around", "summary": "How to understand directions such as 往左拐 and 对面, and how to deal with taxis, subway transfers and ticket types." },
+    { "id": "l4", "title": "Plans, phone calls and time", "summary": "How to invite someone, accept or decline politely, handle common phone situations, and understand time expressions such as 差一刻, 后天 and 大后天." },
+    { "id": "l5", "title": "Experiences, opinions and complaints", "summary": "How to talk about past experiences with 过, agree or gently disagree, and explain a problem politely while asking for it to be fixed." }
+  ],
+  "exercises": [
+    {
+      "id": "ex-001",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "You want to ask a stranger on the street where the bank is. Which of these is a natural way to ask?",
+      "choices": ["对不起你，银行在哪儿？", "请银行在哪儿？", "请问，银行在哪儿？", "谢谢，银行在哪儿？"],
+      "answer": { "correct": [2] },
+      "explanation": "请问 ('may I ask') is the standard polite opener before a question to a stranger. 请 alone is used for invitations or commands, and 谢谢 comes after help, not before.",
+      "variants": [
+        {
+          "prompt": "In a shop, you want the assistant to show you a bag on the shelf. Which of these is a natural polite request?",
+          "choices": ["请给我看看那个包。", "请问给我看看那个包。", "给我看包了。", "你看看我那个包。"],
+          "answer": { "correct": [0] },
+          "explanation": "请 + a request (给我看看) is a polite way to ask someone to do something. 请问 only introduces questions, and the other sentences are ungrammatical or mean something else."
+        }
+      ]
+    },
+    {
+      "id": "ex-002",
+      "lesson": "l1",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Fill in the blank with an affirmative-negative form to make a polite request: 你___帮我拍照？ (Could you take a photo for me?)",
+      "answer": { "blanks": [["能不能", "可不可以", "可以不可以"]], "accents": false },
+      "explanation": "The affirmative-negative forms 能不能 and 可不可以 turn a statement into a polite yes/no request, so the sentence needs no 吗.",
+      "variants": [
+        {
+          "prompt": "Fill in the blank: ___你帮我看一下行李，好吗？ (Could I trouble you to watch my luggage for a moment?)",
+          "answer": { "blanks": [["麻烦", "请", "劳驾"]], "accents": false },
+          "explanation": "麻烦你… means 'may I trouble you to…' and makes a request polite. 请 and 劳驾 also work at the start of such a request."
+        }
+      ]
+    },
+    {
+      "id": "ex-003",
+      "lesson": "l1",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Match each thing someone says to you with a natural reply.",
+      "answer": { "pairs": [["谢谢！", "不客气。"], ["对不起，我来晚了。", "没关系。"], ["你的中文说得真好！", "哪里哪里。"], ["我先走了。", "慢走。"]] },
+      "explanation": "不客气 answers thanks, 没关系 answers an apology, 哪里哪里 is a modest reply to a compliment, and 慢走 is said to someone who is leaving.",
+      "variants": [
+        {
+          "prompt": "Match each thing someone says to you with a natural reply.",
+          "answer": { "pairs": [["辛苦了！", "不辛苦，应该的。"], ["好久不见！", "是啊，你最近好吗？"], ["打扰了。", "没事，请进。"], ["多吃点儿！", "谢谢，我已经吃饱了。"]] },
+          "explanation": "Each reply is the usual answer to its formula. You play down your effort after 辛苦了, ask after the person after 好久不见, reassure a visitor who says 打扰了, and decline more food politely."
+        }
+      ]
+    },
+    {
+      "id": "ex-004",
+      "lesson": "l1",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "On the subway, you accidentally bump lightly into someone. Which of these is a natural thing to say?",
+      "choices": ["没关系。", "不好意思。", "不客气。", "慢走。"],
+      "answer": { "correct": [1] },
+      "explanation": "不好意思 is the everyday apology for small inconveniences. 没关系 is what the other person would answer, and the other two are for thanks and farewells.",
+      "variants": [
+        {
+          "prompt": "You visit a friend's home and the host hands you a gift. Which of these is a customary polite first response?",
+          "choices": ["不用谢。", "慢走。", "没事儿。", "你太客气了。"],
+          "answer": { "correct": [3] },
+          "explanation": "你太客气了 ('you're too kind') is the customary modest reaction when someone gives you a gift. 不用谢 answers thanks and 没事儿 answers an apology."
+        }
+      ]
+    },
+    {
+      "id": "ex-005",
+      "lesson": "l2",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Fill in the blank: 服务员，___！ (Waiter, the bill, please!)",
+      "answer": { "blanks": [["买单", "埋单", "结账", "结帐"]], "accents": false },
+      "explanation": "买单 (also written 埋单) and 结账 (also written 结帐) are the usual words for asking for the bill in a restaurant.",
+      "variants": [
+        {
+          "prompt": "Fill in the blank: 这些菜我们吃不完，可以帮我们___吗？ (We can't finish these dishes. Could you pack them up for us?)",
+          "answer": { "blanks": [["打包", "打包一下"]], "accents": false },
+          "explanation": "打包 means to pack leftovers to take away, and it's very common at the end of a meal in China."
+        }
+      ]
+    },
+    {
+      "id": "ex-006",
+      "lesson": "l2",
+      "type": "ordering",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Put these lines of a conversation between a waiter and a customer in the most natural order.",
+      "answer": { "order": ["欢迎光临！请问几位？", "两位。", "这边请，这是菜单。", "我们要一个宫保鸡丁和一个酸辣汤。", "好的，请稍等。"] },
+      "explanation": "The waiter greets the customer and asks how many people there are, the customer answers, the waiter seats them with a menu, the customer orders, and the waiter confirms.",
+      "variants": [
+        {
+          "prompt": "Put these lines of a conversation between a customer and a waiter in the most natural order.",
+          "answer": { "order": ["你好，我们想点菜。", "好的，您想吃点儿什么？", "有什么推荐的吗？", "我们这儿的红烧肉很有名。", "那就来一个红烧肉吧。"] },
+          "explanation": "The customer says they're ready to order, the waiter asks what they want, the customer asks for a recommendation, the waiter suggests a dish, and the customer chooses it."
+        }
+      ]
+    },
+    {
+      "id": "ex-007",
+      "lesson": "l2",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "A jacket costs 300 yuan. The sign in the shop says 打八折. How many yuan do you pay?",
+      "answer": { "value": 240, "tolerance": 0, "unit": "yuan" },
+      "explanation": "打八折 means you pay 80% of the price (20% off), so 300 × 0.8 = 240 yuan.",
+      "variants": [
+        {
+          "prompt": "A bag costs 150 yuan. The sign says 打七折. How many yuan do you pay?",
+          "answer": { "value": 105, "tolerance": 0, "unit": "yuan" },
+          "explanation": "打七折 means you pay 70% of the price, so 150 × 0.7 = 105 yuan."
+        },
+        {
+          "prompt": "A pair of shoes costs 400 yuan. The sign says 打九五折. How many yuan do you pay?",
+          "answer": { "value": 380, "tolerance": 0, "unit": "yuan" },
+          "explanation": "打九五折 means you pay 95% of the price, so 400 × 0.95 = 380 yuan."
+        }
+      ]
+    },
+    {
+      "id": "ex-008",
+      "lesson": "l2",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "At a market, you think the price is too high. Which of these is a natural way to ask for a lower price?",
+      "choices": ["多少钱便宜？", "太贵了，能贵一点儿吗？", "太贵了，能便宜一点儿吗？", "太便宜了，能多一点儿吗？"],
+      "answer": { "correct": [2] },
+      "explanation": "能便宜一点儿吗 means 'can it be a bit cheaper?', the standard bargaining phrase. The other choices are ungrammatical or ask for the opposite.",
+      "variants": [
+        {
+          "prompt": "Which of these correctly asks how much something costs?",
+          "choices": ["这个多少钱？", "这个几钱？", "这个是多钱？", "多少这个钱？"],
+          "answer": { "correct": [0] },
+          "explanation": "这个多少钱 is the standard way to ask a price. 几 needs a measure word (几块钱), and the other word orders are wrong."
+        }
+      ]
+    },
+    {
+      "id": "ex-009",
+      "lesson": "l2",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Fill in the measure word: 我想要一___咖啡。 (I'd like a cup of coffee.)",
+      "answer": { "blanks": [["杯"]], "accents": false },
+      "explanation": "杯 is the measure word for a cup or glass of a drink.",
+      "variants": [
+        {
+          "prompt": "Fill in the measure word: 我买了两___电影票。 (I bought two cinema tickets.)",
+          "answer": { "blanks": [["张"]], "accents": false },
+          "explanation": "张 is used for flat things such as tickets, tables, photos and paper."
+        },
+        {
+          "prompt": "Fill in the measure word: 他点了一___牛肉面。 (He ordered a bowl of beef noodles.)",
+          "answer": { "blanks": [["碗"]], "accents": false },
+          "explanation": "碗 means 'bowl' and is the measure word for food served in a bowl, such as noodles, rice or soup."
+        }
+      ]
+    },
+    {
+      "id": "ex-010",
+      "lesson": "l2",
+      "type": "matching",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Match each noun with the measure word normally used with it.",
+      "answer": { "pairs": [["衬衫", "件"], ["词典", "本"], ["自行车", "辆"], ["河", "条"]] },
+      "explanation": "件 is for clothes worn on the upper body, 本 for books, 辆 for vehicles, and 条 for long, narrow things such as rivers.",
+      "variants": [
+        {
+          "prompt": "Match each noun with the measure word normally used with it.",
+          "answer": { "pairs": [["雨伞", "把"], ["信", "封"], ["电脑", "台"], ["树", "棵"]] },
+          "explanation": "把 is for objects with a handle, 封 for letters, 台 for machines, and 棵 for trees and plants."
+        }
+      ]
+    },
+    {
+      "id": "ex-011",
+      "lesson": "l3",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Someone gives you directions: 到了第二个路口往左拐。 What should you do?",
+      "choices": ["Turn right at the second intersection", "Turn left at the second intersection", "Go straight through two intersections", "Turn left at the second traffic light"],
+      "answer": { "correct": [1] },
+      "explanation": "路口 is an intersection and 往左拐 means 'turn left'. A traffic light would be 红绿灯.",
+      "variants": [
+        {
+          "prompt": "Someone tells you: 银行就在邮局对面。 Where is the bank?",
+          "choices": ["Next to the post office", "Behind the post office", "Inside the post office", "Opposite the post office"],
+          "answer": { "correct": [3] },
+          "explanation": "对面 means 'opposite' or 'across from'. Next to would be 旁边 and behind would be 后面."
+        }
+      ]
+    },
+    {
+      "id": "ex-012",
+      "lesson": "l3",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "On the subway you hear: 乘客您好，本站可以换乘2号线。 What does the announcement tell you?",
+      "choices": ["You can transfer to Line 2 at this station", "Line 2 is closed today", "This is the last stop of Line 2", "You must buy a new ticket for Line 2"],
+      "answer": { "correct": [0] },
+      "explanation": "换乘 means 'to transfer' between lines, and 本站 means 'this station'.",
+      "variants": [
+        {
+          "prompt": "At a ticket window, the clerk asks you: 您要单程票还是往返票？ What is she asking?",
+          "choices": ["Window seat or aisle seat?", "First class or second class?", "One-way ticket or return ticket?", "Today's train or tomorrow's?"],
+          "answer": { "correct": [2] },
+          "explanation": "单程 means 'one-way' and 往返 means 'there and back', so this is a return ticket."
+        }
+      ]
+    },
+    {
+      "id": "ex-013",
+      "lesson": "l3",
+      "type": "true_false",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "True or false: in everyday Chinese, 打车 means 'to take a taxi'.",
+      "answer": { "value": true },
+      "explanation": "打车 is the common colloquial verb for taking or hailing a taxi, including through a ride-hailing app.",
+      "variants": [
+        {
+          "prompt": "True or false: 坐地铁 means 'to take the bus'.",
+          "answer": { "value": false },
+          "explanation": "地铁 is the subway, so 坐地铁 means 'to take the subway'. Taking the bus is 坐公交车."
+        }
+      ]
+    },
+    {
+      "id": "ex-014",
+      "lesson": "l4",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 3,
+      "prompt": "Write a short WeChat message in Chinese inviting a friend to see a film on Saturday evening. Suggest a time and a place to meet.",
+      "maxChars": 80,
+      "answer": {
+        "reference": "你星期六晚上有空吗？要不要一起去看电影？我们七点在电影院门口见，怎么样？",
+        "rubric": [
+          { "point": "Uses a natural invitation structure such as 有空吗, 要不要一起 or 我们一起…吧", "weight": 2 },
+          { "point": "Mentions Saturday evening correctly (星期六晚上 or 周六晚上)", "weight": 1 },
+          { "point": "Suggests a specific meeting time and place", "weight": 2 },
+          { "point": "Sentences are grammatical and suitable for a friend", "weight": 1 }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "A good invitation checks the friend is free, proposes the activity with 要不要一起, and fixes when and where to meet.",
+      "variants": [
+        {
+          "prompt": "A colleague has invited you to dinner tomorrow evening. Write a short reply in Chinese that politely declines, gives a reason, and suggests another time.",
+          "maxChars": 80,
+          "answer": {
+            "reference": "谢谢你的邀请！不过我明天晚上要加班，去不了。改天我请你吃饭，好吗？",
+            "rubric": [
+              { "point": "Thanks the colleague for the invitation", "weight": 1 },
+              { "point": "Declines politely, for example with 不过…去不了 or 恐怕不行", "weight": 2 },
+              { "point": "Gives a reason for not going", "weight": 1 },
+              { "point": "Suggests another time, for example with 改天 or 下次", "weight": 2 }
+            ],
+            "passMark": 0.6
+          },
+          "explanation": "A polite refusal in Chinese thanks the person first, softens the 'no' with a reason, and offers 改天 or 下次 so the relationship stays warm."
+        }
+      ]
+    },
+    {
+      "id": "ex-015",
+      "lesson": "l4",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "You call a number and the person who answers says: 你打错了。 What do they mean?",
+      "choices": ["The line is busy", "Please call back later", "You hit the wrong person", "You dialed the wrong number"],
+      "answer": { "correct": [3] },
+      "explanation": "On the phone, 打错了 means you dialed the wrong number. 打 here is 'to call', not 'to hit'.",
+      "variants": [
+        {
+          "prompt": "During a phone call you say: 信号不好，我听不清楚。 What are you telling the other person?",
+          "choices": ["The signal is bad, so I can't hear clearly", "My battery is almost dead", "You are speaking too fast", "I don't understand your accent"],
+          "answer": { "correct": [0] },
+          "explanation": "信号 is the phone signal, and 听不清楚 means 'can't hear clearly'."
+        }
+      ]
+    },
+    {
+      "id": "ex-016",
+      "lesson": "l4",
+      "type": "numeric",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Someone tells you: 现在差一刻八点。 How many minutes past seven is it?",
+      "answer": { "value": 45, "tolerance": 0, "unit": "minutes" },
+      "explanation": "差一刻八点 means 'a quarter to eight', which is 7:45, so 45 minutes past seven.",
+      "variants": [
+        {
+          "prompt": "A friend says: 电影两点半开始，现在差十分两点。 How many minutes are left before the film starts?",
+          "answer": { "value": 40, "tolerance": 0, "unit": "minutes" },
+          "explanation": "差十分两点 is 1:50 and 两点半 is 2:30, so there are 40 minutes left."
+        },
+        {
+          "prompt": "A friend complains: 我们约好十点见面，他十点二十才到。 How many minutes late was he?",
+          "answer": { "value": 20, "tolerance": 0, "unit": "minutes" },
+          "explanation": "They agreed to meet at 10:00 and he arrived at 十点二十 (10:20), so he was 20 minutes late. 才 stresses that this was later than expected."
+        }
+      ]
+    },
+    {
+      "id": "ex-017",
+      "lesson": "l4",
+      "type": "mcq",
+      "grading": "auto",
+      "difficulty": 3,
+      "prompt": "Today is Wednesday. A friend says: 我们后天见吧。 On which day will you meet?",
+      "choices": ["Thursday", "Saturday", "Friday", "Monday"],
+      "answer": { "correct": [2] },
+      "explanation": "后天 is the day after tomorrow, which is two days after Wednesday: Friday.",
+      "variants": [
+        {
+          "prompt": "Today is Monday. A colleague tells you: 会议改到大后天了。 On which day is the meeting now?",
+          "choices": ["Wednesday", "Thursday", "Friday", "Sunday"],
+          "answer": { "correct": [1] },
+          "explanation": "大后天 is three days from today, so three days after Monday is Thursday."
+        }
+      ]
+    },
+    {
+      "id": "ex-018",
+      "lesson": "l5",
+      "type": "cloze",
+      "grading": "auto",
+      "difficulty": 2,
+      "prompt": "Fill in the blank: 你以前吃___北京烤鸭吗？ (Have you ever eaten Peking duck?)",
+      "answer": { "blanks": [["过"]], "accents": false },
+      "explanation": "过 after a verb marks an experience, something that has happened at least once. 以前…吗 asks whether you have ever done it.",
+      "variants": [
+        {
+          "prompt": "Fill in the blank: 我从来___去过上海。 (I have never been to Shanghai.)",
+          "answer": { "blanks": [["没", "没有"]], "accents": false },
+          "explanation": "Experiences with 过 are negated with 没 or 没有, never with 不. 从来没(有)…过 means 'have never…'."
+        }
+      ]
+    },
+    {
+      "id": "ex-019",
+      "lesson": "l5",
+      "type": "short_text",
+      "grading": "auto",
+      "difficulty": 1,
+      "prompt": "Write the Chinese word for 'to agree', as in 'I agree with your view'.",
+      "answer": { "accepted": ["同意", "赞成"], "caseSensitive": false, "accents": false },
+      "explanation": "同意 is the everyday word for 'to agree' (我同意你的看法). 赞成 ('to approve, be in favour of') is also correct here.",
+      "variants": [
+        {
+          "prompt": "Write a short Chinese expression meaning 'not necessarily', used to disagree gently with someone's opinion.",
+          "answer": { "accepted": ["不一定", "未必", "不见得"], "caseSensitive": false, "accents": false },
+          "explanation": "不一定 is the most common way to say 'not necessarily'. 未必 and 不见得 have the same meaning and sound a little more formal."
+        }
+      ]
+    },
+    {
+      "id": "ex-020",
+      "lesson": "l5",
+      "type": "open",
+      "grading": "llm",
+      "difficulty": 3,
+      "prompt": "The air conditioner in your hotel room doesn't work. In 1-2 sentences of Chinese, tell the front desk about the problem and ask politely for a repair or a room change.",
+      "maxChars": 80,
+      "answer": {
+        "reference": "你好，我房间的空调坏了，能不能派人来修一下？如果修不好，可以给我换一个房间吗？",
+        "rubric": [
+          { "point": "States the problem clearly, for example 空调坏了 or 空调不能用", "weight": 2 },
+          { "point": "Asks for a repair or a room change with a polite request form such as 能不能 or 可以…吗", "weight": 2 },
+          { "point": "Uses a polite opener or softener such as 你好 or 不好意思", "weight": 1 }
+        ],
+        "passMark": 0.6
+      },
+      "explanation": "An effective complaint names the problem with 坏了 and turns the demand into a polite question with 能不能 or 可以…吗.",
+      "variants": [
+        {
+          "prompt": "In a restaurant, the dish you receive is cold and is not what you ordered. In 1-2 sentences of Chinese, tell the waiter about the problem and ask politely for it to be changed.",
+          "maxChars": 80,
+          "answer": {
+            "reference": "服务员，不好意思，这个菜不是我点的，而且是凉的。能不能帮我换一下？",
+            "rubric": [
+              { "point": "Says that the dish is not what was ordered, for example 不是我点的", "weight": 2 },
+              { "point": "Mentions that the dish is cold, for example 凉了 or 是凉的", "weight": 1 },
+              { "point": "Politely asks for it to be changed, for example 能不能帮我换一下", "weight": 2 }
+            ],
+            "passMark": 0.6
+          },
+          "explanation": "不是我点的 is the natural way to say 'this isn't what I ordered', and asking with 能不能…换一下 keeps the complaint polite."
+        }
+      ]
+    }
+  ],
+  "session": { "exercisesPerCycle": 20, "passScore": 0.7 }
+}
