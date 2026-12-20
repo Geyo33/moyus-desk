@@ -21,7 +21,7 @@ The name comes from 摸鱼 (*mō yú*, "touching fish"), a Chinese expression fo
    - **Edge**: point at the download, click **…** → **Keep**, then **Show more** → **Keep anyway**.
    - **Chrome**: click **Keep** (or **…** → **Keep**) in the list of downloads.
 3. Open the file. Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
-4. Follow the installer. You don't need admin rights. At the end, leave **Run Moyu’s Desk** ticked and click **Finish**.
+4. Follow the installer. You don't need admin rights. If an older version of Moyu is installed, choose **Do not uninstall**: the other choice turns off **Start Moyu when Windows starts**. At the end, leave **Run Moyu’s Desk** ticked and click **Finish**.
 
 Moyu appears on your screen, says hello and helps you pick a first topic.
 

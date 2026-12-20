@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.1
+
+Small fixes to the guides.
+
+- The README says what to choose when an older version is installed: **Do not uninstall**. The other choice turns off starting Moyu with Windows.
+- The core spec's sources now sit under the provider table, and DeepSeek and Gemini prices link to the companies' own pages.
+
+If you already have 0.2.0, Moyu offers this update in its menu. Otherwise, see the [README](https://github.com/Geyo33/moyus-desk#install).
+
 ## 0.2.0
 
 First public version.

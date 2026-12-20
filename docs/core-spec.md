@@ -215,8 +215,20 @@ Using a subscription inside the app, by provider (as of November 2026):
 | Kimi | No: membership key limited to approved coding tools | Kimi Platform API key |
 | GLM (Z.ai) | No: Coding Plan forbids use from your own apps | Z.ai API key |
 | Qwen | No: free OAuth tier ended Apr 15, 2026 | ModelStudio API key, OpenRouter |
-| DeepSeek | No consumer plan for API use | Pay-as-you-go, about $0.30 / $1.20 per million tokens in / out (V4.1 Flash) |
-| Gemini | No plan login | Free API tier with daily limits |
+| DeepSeek | No consumer plan for API use | Pay-as-you-go, about $0.30 / $1.20 per million tokens in / out (V4.1 Flash), half price off-peak (December 2026) |
+| Gemini | No plan login | Free API tier with limits; Google may use free-tier prompts to improve its products (December 2026) |
+
+Sources:
+
+- [Claude Code legal and compliance (third-party login policy)](https://code.claude.com/docs/en/legal-and-compliance)
+- [Sign in with ChatGPT for open-source apps (OpenAI Cookbook)](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt)
+- [ChatGPT plan usage for open-source and locally hosted apps](https://developers.openai.com/siwc/token-sharing-open-source.md)
+- [Using your ChatGPT plan in other apps (OpenAI Help)](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites)
+- [Kimi Code benefits](https://www.kimi.com/code/docs/en/benefits.html)
+- [Z.ai subscription terms](https://docs.z.ai/legal-agreement/subscription-terms)
+- [Qwen Code README (free tier discontinued)](https://github.com/QwenLM/qwen-code)
+- [DeepSeek API models and pricing](https://api-docs.deepseek.com/quick_start/pricing)
+- [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
 
 ## Later
 
@@ -226,15 +238,3 @@ Not in v1:
 - **Attaching documents in-app** for in-app topic creation.
 - **A place to share topics** (gallery or marketplace).
 - **Sync** between computers.
-
-## Sources
-
-- [Claude Code legal and compliance (third-party login policy)](https://code.claude.com/docs/en/legal-and-compliance)
-- [Sign in with ChatGPT for open-source apps (OpenAI Cookbook)](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt)
-- [ChatGPT plan usage for open-source and locally hosted apps](https://developers.openai.com/siwc/token-sharing-open-source.md)
-- [Using your ChatGPT plan in other apps (OpenAI Help)](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites)
-- [Kimi Code benefits](https://www.kimi.com/code/docs/en/benefits.html)
-- [Z.ai subscription terms](https://docs.z.ai/legal-agreement/subscription-terms)
-- [Qwen Code README (free tier discontinued)](https://github.com/QwenLM/qwen-code)
-- [DeepSeek API pricing, November 2026 (BenchLM)](https://www.benchlm.ai/deepseek/api-pricing)
-- [Gemini API free tier, October 2026 (Apidog)](https://apidog.com/blog/gemini-api-free-tier/)
